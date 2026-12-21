@@ -1,0 +1,71 @@
+SILICONROUTE V13 - DEVELOPMENT REPORT
+==========================================
+
+Development day: 14
+Hardware designs: 5
+ALU scenarios tested: 7
+Integration tests: 52
+Passed tests: 52
+Failed tests: 0
+
+IMPLEMENTED FEATURES
+------------------------------------------
+Yosys JSON integration
+Physical netlist construction
+Dynamic floorplanning
+Gate and terminal placement
+Multilayer A-star routing
+Via-aware path search
+Electrical connectivity validation
+Short-circuit detection
+Open-net detection
+Interactive Swing visualization
+Net highlighting and layer controls
+Projected usage heatmap
+High-resolution PNG export
+Routing performance benchmarking
+Failed sink diagnostic analysis
+
+BEST ALU CONFIGURATION
+------------------------------------------
+SILICONROUTE V13 - ALU OPTIMIZATION REPORT
+==========================================
+
+Baseline: BASELINE
+Best scenario: FOUR_METAL_LAYERS
+
+Metric                         Baseline           Best
+Die dimensions                    64x45          64x45
+Metal layers                          2              4
+Routed nets                          25             36
+Open nets                           105             94
+Sink connectivity                32.65%         40.00%
+Wire length                        1775           2506
+Vias                                 85            194
+Short circuits                        0              0
+Integrity errors                      0              0
+Elapsed ms                      2356.81        9209.27
+
+IMPROVEMENT ANALYSIS
+------------------------------------------
+Open-net reduction: 10.48%
+Connectivity gain: 7.35 percentage points
+Die area increase: 0.00%
+
+Best validation status: INVALID
+Fully connected supported nets: false
+Routing completion: INCOMPLETE
+Further optimization required.
+
+Best means best among tested scenarios only.
+Timing values are single-run measurements.
+Expanded die and additional layers consume more resources.
+Manufacturing sign-off: NOT PERFORMED
+
+PROJECT STATUS
+------------------------------------------
+Integration testing: PASSED
+Best ALU electrical routing: INCOMPLETE
+Foundry-level DRC: NOT PERFORMED
+Timing sign-off: NOT PERFORMED
+Physical fabrication readiness: NOT ESTABLISHED

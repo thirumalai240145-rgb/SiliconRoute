@@ -1,0 +1,2 @@
+Iteration,Label,Connected_Sinks,Failed_Sinks,Connectivity_Percent,Occupancy_Conflicts,Critical_Conflicts,Active_Hotspots,Active_Blocking_Nets,Recurring_Hotspots,Recurring_Nets,Blocked_Node_Hits,Total_Node_Penalty,Total_Net_Penalty
+1,"MEASURED_FOUR_LAYERS",98,147,40.0000,147,1,246,39,0,0,328,656.0000,782.2500

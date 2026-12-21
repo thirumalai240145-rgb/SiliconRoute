@@ -1,0 +1,6 @@
+Module,Electrical_Nets,Net_Arcs,Routed_Arc_Delays,Unverified_Arc_Delays,Max_Estimated_Delay_ps,Max_Routed_Delay_ps,Elapsed_ms
+simple_and,3,3,0,3,0.128000,,2.543375
+half_adder,4,6,0,6,0.307200,,0.032000
+full_adder,8,12,0,12,0.547200,,0.108584
+ripple_carry_adder,29,45,0,45,1.428000,,0.517542
+alu_4bit,130,245,195,50,6.544800,36.696000,33.083750

@@ -1,0 +1,37 @@
+
+==========================================
+
+SILICONROUTE V14 - NEGOTIATED ROUTING REPORT
+
+==========================================
+
+Module: alu_4bit
+Metal layers: 4
+Electrical nets: 130
+Total sinks: 245
+Initial connected sinks: 99
+Final connected sinks: 113
+Recovered sinks: 14
+Initial connectivity: 40.4082%
+Final connectivity: 46.1224%
+Connectivity gain: 5.7143 percentage points
+Initial complete nets: 36
+Final complete nets: 39
+Remaining open nets: 91
+Remaining disconnected sinks: 132
+Initial wire length: 2549
+Final wire length: 2851
+Initial vias: 202
+Final vias: 314
+Protected candidate connectivity: 40.4082%
+Original sink identities changed in global result: 23
+Protected candidate original sinks lost: 0
+Selected strategy: GLOBAL_LEGALIZATION_ROUND_2
+Negotiation rounds: 6
+Historical resource records: 3537
+Short circuits: 0
+Integrity errors: 0
+Independent validation: PASSED
+Routing completion: INCOMPLETE
+Elapsed milliseconds: 10081.3313
+Manufacturing sign-off: NOT PERFORMED

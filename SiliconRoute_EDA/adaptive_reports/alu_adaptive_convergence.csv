@@ -1,0 +1,9 @@
+Round,Strategy,Attempts,Accepted,Temporary_Regressions,Current_Sinks,Best_Sinks,Best_Complete_Nets,Stagnant_Rounds,Restored_Best,Elapsed_ms
+1,"TARGET_FIRST",18,0,0,99,99,36,1,false,3478.762958
+2,"BLOCKER_FIRST",18,0,0,99,99,36,2,false,2140.548333
+3,"STAGNATION_ESCAPE",18,4,3,99,99,36,3,false,2996.224708
+4,"LOW_VIA_COST",18,0,0,99,99,36,2,true,3448.0545
+5,"STAGNATION_ESCAPE",18,5,2,102,99,36,3,false,2086.670958
+6,"LOW_VIA_COST",18,3,0,99,99,36,2,true,1424.005167
+7,"STAGNATION_ESCAPE",18,7,1,102,99,36,3,false,1716.783
+8,"LOW_VIA_COST",18,1,0,99,99,36,2,true,1823.910667

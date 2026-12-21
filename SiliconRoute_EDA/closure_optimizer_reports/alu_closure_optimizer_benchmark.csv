@@ -1,0 +1,12 @@
+Stage,Strategy,Connected_Sinks,Disconnected_Sinks,Complete_Nets,Open_Nets,Wire_Length,Vias,Shorts,Integrity_Errors,Original_Sinks_Lost,Searches,Expanded_Nodes,Search_Limits,Reused_Branches,Valid,Selected,Elapsed_ms
+"1","MULTI_NET_REFERENCE","195","50","96","34","5017","686","0","0","0","0","0","0","0","true","false","0.0"
+"2","STEP3_NEGOTIATED_REFERENCE","185","60","95","35","4431","608","0","0","10","0","0","0","0","true","false","0.0"
+"3","STEP4_PROTECTED_REFERENCE","194","51","96","34","4930","676","0","0","1","0","0","0","0","true","false","0.0"
+"4","INITIAL_CROSSOVER_MOST_COMPLETE_FIRST","180","65","98","32","4256","620","0","0","19","94","152282","0","150","true","false","353.900334"
+"5","RENEGOTIATED_CLOSURE","195","50","96","34","5017","686","0","0","0","3233","6180585","0","0","true","false","10002.89375"
+"6","EXPANDED_PROTECTED_RECOVERY","195","50","96","34","5017","686","0","0","0","586","467425","0","207","true","false","2156.8623740000003"
+"7","EXPANDED_AGGREGATE_RECOVERY","195","50","96","34","5017","686","0","0","0","586","467425","0","207","true","false","2088.114333"
+"8","FINAL_CROSSOVER_MOST_COMPLETE_FIRST","180","65","98","32","4256","620","0","0","19","65","100081","0","179","true","false","129.159875"
+"9","FINAL_CROSSOVER_SHORT_NET_FIRST","165","80","90","40","3823","509","0","0","42","144","269926","0","101","true","false","330.340042"
+"10","FINAL_CROSSOVER_HIGH_FANOUT_FIRST","155","90","64","66","3621","408","0","0","64","177","443645","0","68","true","false","541.442667"
+"11","FINAL_ADD_ONLY_CLEANUP","195","50","96","34","5017","686","0","0","0","0","0","0","0","true","false","59.136875"

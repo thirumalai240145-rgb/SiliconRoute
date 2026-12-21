@@ -1,0 +1,62 @@
+==========================================
+SILICONROUTE V16 - RESOURCE OPTIMIZER
+==========================================
+
+Module: alu_4bit
+Geometry: M3_M4_UPPER_VIAS
+Total electrical nets: 130
+Total sinks: 245
+
+CONNECTIVITY PROGRESSION
+------------------------------------------
+V15 reference connectivity: 55.9184%
+Initial V16 connected sinks: 147
+Initial V16 connectivity: 60.0000%
+Protected phase connected sinks: 181
+Protected phase connectivity: 73.8776%
+Final optimized connected sinks: 182
+Final optimized connectivity: 74.2857%
+Recovered sinks: 35
+Remaining disconnected sinks: 63
+Connectivity gain: 14.2857 percentage points
+Newly connected sink identities: 35
+Lost original sink identities: 0
+
+PHYSICAL ROUTING COMPARISON
+------------------------------------------
+Initial complete nets: 57
+Final complete nets: 86
+Remaining open nets: 44
+Initial wire length: 3789
+Final wire length: 4333
+Initial vias: 460
+Final vias: 638
+Used over-cell nodes: 623
+
+OPTIMIZATION TRANSACTIONS
+------------------------------------------
+Total optimization rounds: 10
+Total transactions: 240
+ACCEPTED: 25
+REJECTED: 166
+NO_PATH: 0
+SEARCH_LIMIT: 0
+BLOCKER_LIMIT: 49
+INVALID_PROPOSAL: 0
+Protected transactions accepted: 24
+Aggregate transactions accepted: 1
+Cleanup recovered sinks: 7
+Restoration searches: 1778
+
+FINAL VALIDATION
+------------------------------------------
+Short circuits: 0
+Integrity errors: 0
+Independent validation: PASSED
+Routing completion: INCOMPLETE
+Aggregate connectivity regression: NOT ACCEPTED
+Previous routing files: PRESERVED
+Rip-up and reroute attempts: PERFORMED
+Technology legality: NOT ESTABLISHED
+Manufacturing sign-off: NOT PERFORMED
+Optimization time: 4626.1620 ms

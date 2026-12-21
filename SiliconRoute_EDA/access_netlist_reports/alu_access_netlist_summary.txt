@@ -1,0 +1,84 @@
+==========================================
+SILICONROUTE V16 - ACCESS-AWARE NETLIST
+==========================================
+
+Module: alu_4bit
+Logical gates: 119
+Electrical nets: 130
+Physical pins: 375
+
+ACTUAL V15 REFERENCE
+------------------------------------------
+Connected sinks: 137
+Disconnected sinks: 108
+Connectivity: 55.9184%
+Complete nets: 48
+Wire length: 3309
+Vias: 394
+
+ROUTING GRAPH SCENARIOS
+------------------------------------------
+
+Policy: BASELINE
+Available nodes: 7809
+Added over-cell nodes: 0
+Graph edges: 17966
+Via edges: 5589
+Over-cell via edges: 0
+Seed connected sinks: 137
+Seed integrity: PASSED
+Statically reachable sinks: 245
+Occupied-graph reachable sinks: 137
+Additional reachable sinks: 0
+Reachability time: 577.8028 ms
+
+Policy: M4_OVERCELL
+Available nodes: 8826
+Added over-cell nodes: 1017
+Graph edges: 20696
+Via edges: 5589
+Over-cell via edges: 0
+Seed connected sinks: 137
+Seed integrity: PASSED
+Statically reachable sinks: 245
+Occupied-graph reachable sinks: 144
+Additional reachable sinks: 7
+Reachability time: 681.0890 ms
+
+Policy: M3_M4_PLANAR_ONLY
+Available nodes: 9843
+Added over-cell nodes: 2034
+Graph edges: 23426
+Via edges: 5589
+Over-cell via edges: 0
+Seed connected sinks: 137
+Seed integrity: PASSED
+Statically reachable sinks: 245
+Occupied-graph reachable sinks: 147
+Additional reachable sinks: 10
+Reachability time: 795.9691 ms
+
+Policy: M3_M4_UPPER_VIAS
+Available nodes: 9843
+Added over-cell nodes: 2034
+Graph edges: 24443
+Via edges: 6606
+Over-cell via edges: 1017
+Seed connected sinks: 137
+Seed integrity: PASSED
+Statically reachable sinks: 245
+Occupied-graph reachable sinks: 147
+Additional reachable sinks: 10
+Reachability time: 802.2105 ms
+
+FINAL ACCESS-AWARE STATUS
+------------------------------------------
+Logical connectivity: PRESERVED
+Physical pin identities: PRESERVED
+Original routing: PRESERVED
+Experimental routing graphs: BUILT
+Original grid obstacle removal: NOT PERFORMED
+New full routes: NOT PERFORMED
+Reachability does not reserve resources.
+Technology legality: NOT ESTABLISHED
+Manufacturing sign-off: NOT PERFORMED

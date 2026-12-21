@@ -1,0 +1,64 @@
+==========================================
+SILICONROUTE V17 - MULTI-NET RECOVERY
+==========================================
+
+Module: alu_4bit
+Geometry: M3_M4_UPPER_VIAS
+Total sinks: 245
+Negotiated hint nets: 130
+Per-net hint resource records: 6076
+
+CONNECTIVITY PROGRESSION
+------------------------------------------
+Initial connected sinks: 185
+Protected connected sinks: 194
+Final connected sinks: 195
+Net recovered sinks: 10
+Remaining failed sinks: 50
+Initial connectivity: 75.5102%
+Protected connectivity: 79.1837%
+Final connectivity: 79.5918%
+Connectivity gain: 4.0816 percentage points
+Newly connected sink identities: 10
+Lost original sink identities: 0
+
+PHYSICAL ROUTING COMPARISON
+------------------------------------------
+Initial complete nets: 95
+Final complete nets: 96
+Remaining open nets: 34
+Initial wire length: 4431
+Final wire length: 5017
+Initial vias: 608
+Final vias: 686
+
+TRANSACTION PERFORMANCE
+------------------------------------------
+Completed rounds: 10
+Total transactions: 240
+ACCEPTED: 8
+REJECTED: 230
+GROUP_LIMIT: 2
+NO_DIAGNOSTIC_PATH: 0
+INVALID_PROPOSAL: 0
+Maximum attempted group size: 9
+Accepted multi-net groups: 8
+Strict routing searches: 2366
+Expanded routing nodes: 1989150
+Search limits reached: 0
+
+FINAL VALIDATION
+------------------------------------------
+Short circuits: 0
+Integrity errors: 0
+Independent validation: PASSED
+Protected sink identities lost: 0
+Routing completion: INCOMPLETE
+Final assessment: CONNECTIVITY_IMPROVED
+Previous V17 report files: PRESERVED
+Negotiated hint paths: NOT automatically committed
+Aggregate phase may change sink identities.
+Technology legality: NOT ESTABLISHED
+Global optimum: NOT GUARANTEED
+Manufacturing sign-off: NOT PERFORMED
+Execution time: 13480.3705 ms

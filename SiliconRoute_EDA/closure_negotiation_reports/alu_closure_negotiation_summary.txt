@@ -1,0 +1,65 @@
+==========================================
+SILICONROUTE V17 - CLOSURE NEGOTIATED ROUTER
+==========================================
+
+Module: alu_4bit
+Geometry policy: M3_M4_UPPER_VIAS
+Physical gates: 119
+Electrical nets: 130
+Total sinks: 245
+
+SOFT NEGOTIATION RESULTS
+------------------------------------------
+Initial provisional sinks: 245
+Best provisional sinks: 245
+Initial overused nodes: 692
+Best overused nodes: 107
+Initial excess demand: 1310
+Best excess demand: 108
+Excess demand reduction: 1202
+Excess demand reduction: 91.7557%
+Best conflicting nets: 92
+Best soft capacity status: OVERUSED
+
+ACTUAL LEGAL ROUTING RESULTS
+------------------------------------------
+V16 connected sinks: 182
+V17 connected sinks: 185
+Net recovered sinks: 3
+Remaining disconnected sinks: 60
+V16 reference connectivity: 74.2857%
+V17 legal connectivity: 75.5102%
+Connectivity gain: 1.2245 percentage points
+V16 complete nets: 86
+V17 complete nets: 95
+Remaining open nets: 35
+Newly connected sink identities: 40
+Lost original sink identities: 37
+Initial wire length: 4333
+Final wire length: 4431
+Initial vias: 638
+Final vias: 608
+
+NEGOTIATION PERFORMANCE
+------------------------------------------
+Completed rounds: 10
+Legalization candidates: 20
+Valid legalization candidates: 20
+Best-state updates: 2
+Historical resource records: 1370
+Execution time: 16753.7823 ms
+
+FINAL VALIDATION
+------------------------------------------
+Short circuits: 0
+Integrity errors: 0
+Independent validation: PASSED
+Aggregate connectivity regression: NOT ACCEPTED
+Routing completion: INCOMPLETE
+Final assessment: CONNECTIVITY_IMPROVED
+Provisional connectivity is not legal connectivity.
+Individual sink identities may change during global legalization.
+Original V16 routes: PRESERVED
+Technology legality: NOT ESTABLISHED
+Global optimum: NOT GUARANTEED
+Manufacturing sign-off: NOT PERFORMED

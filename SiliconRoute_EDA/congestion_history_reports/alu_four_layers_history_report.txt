@@ -1,0 +1,43 @@
+SILICONROUTE V14 - CONGESTION HISTORY
+========================================
+Module: alu_4bit
+Grid: 64x45
+Metal layers: 4
+Recorded observations: 1
+Historical hotspots: 246
+Active hotspots: 246
+Historical blocking nets: 39
+Recurring blocking nets: 0
+Recurring hotspots: 0
+Historical blocked node hits: 328
+Current blocked node hits: 328
+Total node penalty: 656.000
+Total net penalty: 782.250
+
+ITERATION HISTORY
+1. MEASURED_FOUR_LAYERS | Connectivity: 40.00% | Conflicts: 147 | Node hits: 328
+
+LAYER-WISE CONGESTION HISTORY
+M1 | Hotspots: 128 | Hits: 162 | Recurring: 0 | Penalty: 324.000
+M2 | Hotspots: 86 | Hits: 129 | Recurring: 0 | Penalty: 258.000
+M3 | Hotspots: 31 | Hits: 36 | Recurring: 0 | Penalty: 72.000
+M4 | Hotspots: 1 | Hits: 1 | Recurring: 0 | Penalty: 2.000
+
+TOP HISTORICAL BLOCKING NETS
+1. a[2] | Observations: 1 | Affected sinks: 42 | Penalty: 106.875
+2. a[1] | Observations: 1 | Affected sinks: 38 | Penalty: 91.500
+3. a[3] | Observations: 1 | Affected sinks: 28 | Penalty: 67.875
+4. opcode[2] | Observations: 1 | Affected sinks: 25 | Penalty: 61.875
+5. opcode[0] | Observations: 1 | Affected sinks: 24 | Penalty: 60.750
+6. $abc$493$new_n35 | Observations: 1 | Affected sinks: 22 | Penalty: 58.125
+7. a[0] | Observations: 1 | Affected sinks: 19 | Penalty: 52.500
+8. b[1] | Observations: 1 | Affected sinks: 19 | Penalty: 43.125
+9. result[1] | Observations: 1 | Affected sinks: 11 | Penalty: 29.625
+10. $abc$493$new_n51 | Observations: 1 | Affected sinks: 11 | Penalty: 28.875
+
+History valid: true
+
+Penalties are heuristic routing costs.
+Repeated replay is not a new routing solution.
+Routing penalties applied to router: NO
+Routing modification: NOT PERFORMED

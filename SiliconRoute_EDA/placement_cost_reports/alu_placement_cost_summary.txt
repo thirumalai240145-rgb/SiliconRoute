@@ -1,0 +1,42 @@
+
+==========================================
+
+SILICONROUTE V15 - PLACEMENT COST MODEL
+
+DAY 16 - STEP 2
+
+==========================================
+
+Module: alu_4bit
+Physical gates: 119
+Physical pins: 375
+Electrical nets: 130
+Original placement strategy: FIRST_FIT_DECREASING
+Reference connectivity: 46.1224%
+Total HPWL: 4927
+Weighted HPWL: 11304.000000
+Estimated routing demand: 11304.000000
+Estimated routing overflow: 7746.192493
+Peak demand ratio: 6.207519
+Raw congestion cost: 63859.414871
+Raw historical cost: 3428.326065
+Raw density cost: 693.966667
+Peak placement density: 0.950000
+Total cell area: 1017
+Total displacement: 0
+HPWL component: 0.400000
+Congestion component: 0.200000
+Historical component: 0.200000
+Density component: 0.150000
+Displacement component: 0.000000
+Legality penalty: 0.000000
+BASELINE TOTAL PLACEMENT COST: 0.950000
+Diagnostic swaps evaluated: 20
+Legal diagnostic swaps: 20
+Improving diagnostic swaps: 4
+Best legal sampled swap cost: 0.934016
+Candidate placement committed: NO
+Actual routing of candidates: NOT PERFORMED
+Actual connectivity improvement: NOT MEASURED
+Reference routing capacities: FIXED
+Manufacturing sign-off: NOT PERFORMED

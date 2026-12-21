@@ -1,0 +1,4 @@
+Iteration,Attempts,Accepted,Rejected,Connected_Sinks,Failed_Sinks,Fully_Routed_Nets,Connectivity,Wire_Length,Vias
+0,0,0,0,98,147,36,"40.0000",2506,194
+1,74,1,73,99,146,36,"40.4082",2549,202
+2,46,0,46,99,146,36,"40.4082",2549,202

@@ -1,0 +1,164 @@
+==========================================
+SILICONROUTE V18 - FINAL INTEGRATION REPORT
+==========================================
+
+REAL HARDWARE DESIGNS: 5
+PHYSICAL CELLS: 147
+ELECTRICAL NETS: 174
+PHYSICAL PINS: 485
+TOTAL CELL AREA: 1290
+
+ALU LOGICAL MODEL
+------------------------------------------
+==========================================
+DESIGN QUALITY ANALYSIS
+==========================================
+Module: alu_4bit
+Mode: LOGICAL_ESTIMATE
+Physical gates: 119
+Electrical nets: 130
+Physical pins: 375
+
+AREA ANALYSIS
+------------------------------------------
+Die dimensions: 64 x 45
+Die area: 2880
+Total cell area: 1017
+Unoccupied die area: 1863
+Die utilization: 35.3125%
+Placement HPWL: 3762.0000
+
+PERFORMANCE ANALYSIS
+------------------------------------------
+Timing budget: 1000.0000 ps
+Available timing endpoints: 7
+Unavailable timing endpoints: 0
+Timing coverage: 100.0000%
+Maximum available endpoint delay: 385.3244 ps
+Complete modeled critical delay: 385.3244 ps
+Estimated reciprocal delay frequency: 2.5952 GHz
+Worst available output slack: 614.6756 ps
+Violating available endpoints: 0
+Timing status: MODELED_BUDGET_MET
+
+POWER ANALYSIS
+------------------------------------------
+Assumed voltage: 1.0000 V
+Assumed switching activity: 0.2000
+Assumed operating frequency: 1.0000 GHz
+Modeled dynamic power: 329.0000 uW
+Modeled full-cell leakage: 8.2700 uW
+Modeled power subtotal: 337.2700 uW
+Power status: FULL_LOGICAL_POWER_ESTIMATE
+
+COMBINED PPA METRICS
+------------------------------------------
+Power-delay product: 129958.3604 aJ
+Cell area-delay product: 391874.9148 abstract area-unit ps
+Modeled power density: 0.3316 uW / abstract area-unit
+Energy per reference cycle: 337.2700 fJ
+
+CONNECTIVITY
+------------------------------------------
+Modeled sink endpoints: 245 / 245
+Actual routing connectivity: NOT ASSESSED IN LOGICAL MODE
+
+FINAL QUALITY ASSESSMENT
+------------------------------------------
+PPA accounting: PASSED
+Status: LOGICAL_PPA_ESTIMATE
+Execution time: 3.5738 ms
+Layout units: ABSTRACT
+Technology model: ABSTRACT
+Power activity: ASSUMED
+Technology sign-off: NOT PERFORMED
+
+ALU ROUTED RESOURCE MODEL
+------------------------------------------
+==========================================
+DESIGN QUALITY ANALYSIS
+==========================================
+Module: alu_4bit
+Mode: ROUTED_STRICT
+Physical gates: 119
+Electrical nets: 130
+Physical pins: 375
+
+AREA ANALYSIS
+------------------------------------------
+Die dimensions: 64 x 45
+Die area: 2880
+Total cell area: 1017
+Unoccupied die area: 1863
+Die utilization: 35.3125%
+Placement HPWL: 3762.0000
+
+PERFORMANCE ANALYSIS
+------------------------------------------
+Timing budget: 1000.0000 ps
+Available timing endpoints: 0
+Unavailable timing endpoints: 7
+Timing coverage: 0.0000%
+Maximum available endpoint delay: N/A ps
+Complete modeled critical delay: N/A ps
+Estimated reciprocal delay frequency: N/A GHz
+Worst available output slack: N/A ps
+Violating available endpoints: 0
+Timing status: INCOMPLETE_PHYSICAL_TIMING
+
+POWER ANALYSIS
+------------------------------------------
+Assumed voltage: 1.0000 V
+Assumed switching activity: 0.2000
+Assumed operating frequency: 1.0000 GHz
+Modeled dynamic power: 267.2800 uW
+Modeled full-cell leakage: 8.2700 uW
+Modeled power subtotal: 275.5500 uW
+Power status: PARTIAL_ROUTED_RESOURCE_ESTIMATE
+
+COMBINED PPA METRICS
+------------------------------------------
+Power-delay product: N/A aJ
+Cell area-delay product: N/A abstract area-unit ps
+Modeled power density: N/A uW / abstract area-unit
+Energy per reference cycle: N/A fJ
+
+CONNECTIVITY
+------------------------------------------
+Modeled sink endpoints: 195 / 245
+Actual routing connectivity: 79.5918%
+Disconnected sinks: 50
+Routed wire length: 5017
+Routed vias: 686
+
+FINAL QUALITY ASSESSMENT
+------------------------------------------
+PPA accounting: PASSED
+Status: INCOMPLETE_ROUTED_PPA
+Execution time: 3.9715 ms
+Layout units: ABSTRACT
+Technology model: ABSTRACT
+Power activity: ASSUMED
+Technology sign-off: NOT PERFORMED
+Complete PPA metrics withheld because physical coverage is incomplete.
+
+PERFORMANCE BENCHMARK
+------------------------------------------
+Warm-up runs per case: 1
+Measured runs per case: 3
+Measured cases: 6
+Measured executions: 18
+Scope: STA, power estimation and PPA aggregation using prepared wire models.
+Import, routing, graph construction, wire extraction and GUI excluded.
+simple_and | LOGICAL_ESTIMATE | Min=0.0458 ms | Max=0.0938 ms | Average=0.0634 ms | Median=0.0507 ms
+half_adder | LOGICAL_ESTIMATE | Min=0.0520 ms | Max=0.0619 ms | Average=0.0555 ms | Median=0.0526 ms
+full_adder | LOGICAL_ESTIMATE | Min=0.0904 ms | Max=0.1073 ms | Average=0.0969 ms | Median=0.0931 ms
+ripple_carry_adder | LOGICAL_ESTIMATE | Min=0.3092 ms | Max=0.3595 ms | Average=0.3328 ms | Median=0.3296 ms
+alu_4bit | LOGICAL_ESTIMATE | Min=1.6975 ms | Max=1.7260 ms | Average=1.7125 ms | Median=1.7139 ms
+alu_4bit | ROUTED_STRICT | Min=0.8414 ms | Max=0.9944 ms | Average=0.9041 ms | Median=0.8765 ms
+
+MODEL LIMITATIONS
+Abstract timing and capacitance models.
+Assumed switching activity.
+Actual ALU routing: INCOMPLETE.
+Full physical PPA sign-off: NOT PERFORMED.

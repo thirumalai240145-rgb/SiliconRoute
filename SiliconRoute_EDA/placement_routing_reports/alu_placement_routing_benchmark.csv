@@ -1,0 +1,3 @@
+Scenario,Gates,Nets,Pins,Layers,HPWL,MST,Connected_Sinks,Failed_Sinks,Fully_Routed_Nets,Open_Nets,Connectivity_Percent,Wire_Length,Vias,Short_Circuits,Integrity_Valid,Routing_Status,Elapsed_ms
+ORIGINAL_PLACEMENT,119,130,375,4,4927,5534,98,147,36,94,40.0,2506,194,0,true,INCOMPLETE,9922.15325
+OPTIMIZED_PLACEMENT,119,130,375,4,3762,4195,123,122,44,86,50.204081632653065,2823,270,0,true,INCOMPLETE,10052.610417

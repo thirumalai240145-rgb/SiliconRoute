@@ -1,0 +1,55 @@
+==========================================
+SILICONROUTE V17 - NEGOTIATED DEMAND MODEL
+==========================================
+
+Module: alu_4bit
+Actual V16 reference connectivity: 74.2857%
+Node capacity: 1 distinct electrical net
+
+RESOURCE DEMAND COMPARISON
+------------------------------------------
+Available nodes              | Seed=  9843 | Provisional=  9843
+Occupied nodes               | Seed=  5061 | Provisional=  6228
+Total resource demand        | Seed=  5061 | Provisional=  7538
+Overused nodes               | Seed=     0 | Provisional=   692
+Excess demand                | Seed=     0 | Provisional=  1310
+Maximum node demand          | Seed=     1 | Provisional=     9
+Conflicting nets             | Seed=     0 | Provisional=    96
+Connected sinks              | Seed=   182 | Provisional=   245
+
+PROVISIONAL LAYER CONGESTION
+------------------------------------------
+M1 | Capacity=2220 | Occupied=1666 | Demand=1875 | Overused=175 | Excess=209 | History=5016
+M2 | Capacity=1863 | Occupied=1140 | Demand=1219 | Overused=60 | Excess=79 | History=1896
+M3 | Capacity=2880 | Occupied=1860 | Demand=2392 | Overused=244 | Excess=532 | History=12768
+M4 | Capacity=2880 | Occupied=1562 | Demand=2052 | Overused=213 | Excess=490 | History=11760
+
+HISTORICAL PENALTY UPDATES
+------------------------------------------
+Round=1 | Present=30 | Updated nodes=692 | Total history=10480 | Maximum history=64
+Round=2 | Present=42 | Updated nodes=692 | Total history=20960 | Maximum history=128
+Round=3 | Present=54 | Updated nodes=692 | Total history=31440 | Maximum history=192
+
+TOP CONFLICTING ELECTRICAL NETS
+------------------------------------------
+1. $abc$493$new_n23 | Conflicted nodes=132 | Foreign demand=270
+2. $abc$493$new_n89 | Conflicted nodes=127 | Foreign demand=394
+3. $abc$493$new_n98 | Conflicted nodes=124 | Foreign demand=386
+4. $abc$493$new_n26 | Conflicted nodes=122 | Foreign demand=507
+5. $abc$493$new_n52 | Conflicted nodes=105 | Foreign demand=268
+6. $abc$493$new_n21 | Conflicted nodes=100 | Foreign demand=423
+7. $abc$493$new_n38 | Conflicted nodes=79 | Foreign demand=302
+8. $abc$493$new_n19 | Conflicted nodes=78 | Foreign demand=143
+9. $abc$493$new_n95 | Conflicted nodes=70 | Foreign demand=343
+10. $abc$493$new_n48 | Conflicted nodes=64 | Foreign demand=208
+
+FINAL DEMAND STATUS
+------------------------------------------
+Actual legal seed connected sinks: 182
+Provisional connected sinks: 245
+Provisional capacity legality: OVERUSED
+Provisional connectivity is not legal routing.
+Historical updates alone do not remove conflicts.
+Original V16 routes: PRESERVED
+Legalization: NOT PERFORMED
+Manufacturing sign-off: NOT PERFORMED

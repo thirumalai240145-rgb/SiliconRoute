@@ -1,0 +1,4 @@
+Candidate,Selected,Eligible,Placement_Cost,HPWL,Standard_Connected,Recovered_Connected,Final_Connected,Final_Failed,Complete_Nets,Open_Nets,Connectivity_Percent,Wire_Length,Vias,Short_Circuits,Integrity_Errors,Valid,Negotiation_Rounds,Searches,Expanded_Nodes,Elapsed_ms
+ORIGINAL_PLACEMENT,false,true,0.9500000000000001,4927,98,99,113,132,39,91,46.12244897959184,2851,314,0,0,true,6,3811,7237939,30165.477708
+OPTIMIZED_PLACEMENT,true,true,0.6805235481228413,3762,123,126,137,108,48,82,55.91836734693877,3309,394,0,0,true,6,3639,5237126,25086.485083
+ALTERNATIVE_SEARCH,false,true,0.7750316776895344,4337,105,117,137,108,44,86,55.91836734693877,3519,470,0,0,true,6,3701,5511828,24477.978708

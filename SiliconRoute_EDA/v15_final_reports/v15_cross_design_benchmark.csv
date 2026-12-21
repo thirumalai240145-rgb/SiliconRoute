@@ -1,0 +1,6 @@
+Module,Die_Width,Die_Height,Layers,Gates,Nets,Pins,Cell_Area,Control_Connected,Alternative_Connected,Selected_Connected,Selected_Failed,Complete_Nets,Open_Nets,Connectivity_Percent,Connectivity_Gain,HPWL,Wire_Length,Vias,Moved_Gates,Selected_Strategy,Short_Circuits,Integrity_Errors,Pipeline_ms
+simple_and,10,11,4,1,3,6,9,3,3,3,0,3,0,100.0,0.0,17,17,2,0,ORIGINAL_PLACEMENT,0,0,507.71375
+half_adder,12,15,4,2,4,10,24,6,6,6,0,4,0,100.0,0.0,45,48,7,0,ORIGINAL_PLACEMENT,0,0,187.262042
+full_adder,15,18,4,5,8,20,48,12,10,12,0,8,0,100.0,0.0,116,145,14,0,ORIGINAL_PLACEMENT,0,0,394.151042
+ripple_carry_adder,24,30,4,20,29,74,192,31,34,34,11,19,10,75.55555555555556,6.666666666666671,531,509,76,1,CUSTOM_PLACEMENT,0,0,2052.400166
+alu_4bit,64,45,4,119,130,375,1017,113,137,137,108,48,82,55.91836734693877,9.795918367346935,3762,3309,394,82,OPTIMIZED_PLACEMENT,0,0,59662.620833

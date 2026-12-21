@@ -1,0 +1,6 @@
+Module,Gates,Electrical_Nets,Timing_Nodes,Net_Arcs,Cell_Arcs,Total_Arcs,Primary_Inputs,Primary_Outputs,Maximum_Logic_Depth,Topological_Validation,Physically_Checked_Net_Arcs
+simple_and,1,3,6,3,2,5,2,1,1,true,0
+half_adder,2,4,10,6,4,10,2,2,1,true,0
+full_adder,5,8,20,12,10,22,3,2,3,true,0
+ripple_carry_adder,20,29,74,45,40,85,9,5,9,true,0
+alu_4bit,119,130,375,245,238,483,11,7,12,true,245

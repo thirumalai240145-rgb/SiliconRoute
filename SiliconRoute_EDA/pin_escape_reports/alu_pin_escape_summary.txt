@@ -1,0 +1,61 @@
+==========================================
+SILICONROUTE V16 - PIN ESCAPE PLANNER
+==========================================
+
+Module: alu_4bit
+Physical pins: 375
+Electrical nets: 130
+Metal layers: 4
+Connected sinks: 137
+Disconnected sinks: 108
+Reference connectivity: 55.9184%
+
+SEARCH PARAMETERS
+------------------------------------------
+Maximum path moves: 6
+Minimum escape distance: 3
+Maximum expansions per pin: 40000
+
+PIN ESCAPE RESULTS
+------------------------------------------
+Failed connections examined: 108
+Unique target pins: 190
+AVAILABLE: 99
+CONDITIONAL_REQUIRES_RIPUP: 91
+NO_ESCAPE_WITHIN_LIMIT: 0
+Total directional candidates: 281
+Immediately available candidates: 130
+Conditional candidates: 151
+Expanded local search nodes: 6960
+Search limits reached: 0
+
+TOP ESCAPE BLOCKING NETS
+------------------------------------------
+1. a[1] | Target pins=15 | Associated failures=20 | Preferred paths=10
+2. a[3] | Target pins=12 | Associated failures=14 | Preferred paths=9
+3. a[0] | Target pins=12 | Associated failures=12 | Preferred paths=8
+4. $abc$493$new_n51 | Target pins=5 | Associated failures=8 | Preferred paths=5
+5. result[3] | Target pins=6 | Associated failures=6 | Preferred paths=5
+6. opcode[2] | Target pins=5 | Associated failures=6 | Preferred paths=4
+7. a[2] | Target pins=7 | Associated failures=9 | Preferred paths=3
+8. $abc$493$new_n35 | Target pins=3 | Associated failures=6 | Preferred paths=3
+9. b[0] | Target pins=5 | Associated failures=5 | Preferred paths=3
+10. $abc$493$new_n38 | Target pins=3 | Associated failures=3 | Preferred paths=3
+
+FAILED CONNECTION COVERAGE
+------------------------------------------
+Both endpoints have candidates: 108
+Both endpoints have available paths: 18
+Escapes committed to routing grid: 0
+
+FINAL PLANNING STATUS
+------------------------------------------
+Pin relocation: NOT PERFORMED
+Foreign wire removal: NOT PERFORMED
+Original routing: PRESERVED
+Full sink recovery: NOT PERFORMED
+Candidates are local paths, not full connections.
+Conditional paths require blocker removal and revalidation.
+Search retains the best path per first exit.
+Manufacturing sign-off: NOT PERFORMED
+Planning time: 93.126 ms

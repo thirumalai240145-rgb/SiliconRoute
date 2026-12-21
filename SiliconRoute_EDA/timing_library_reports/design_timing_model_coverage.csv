@@ -1,0 +1,6 @@
+Module,Physical_Cells,Electrical_Nets,Physical_Pins,Mapped_Cells,Coverage,Physical_Area,Model_Input_Capacitance_fF,Estimated_Leakage_uW
+simple_and,1,3,6,1,100.0000,9,2.4000,0.0750
+half_adder,2,4,10,2,100.0000,24,5.6000,0.1850
+full_adder,5,8,20,5,100.0000,48,12.4000,0.3850
+ripple_carry_adder,20,29,74,20,100.0000,192,49.6000,1.5400
+alu_4bit,119,130,375,119,100.0000,1017,275.4000,8.2700

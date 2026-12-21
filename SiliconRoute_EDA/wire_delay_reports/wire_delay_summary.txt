@@ -1,0 +1,60 @@
+==========================================
+SILICONROUTE V18 - WIRE DELAY REPORT
+==========================================
+
+TECHNOLOGY ASSUMPTIONS
+
+Wire resistance: 8.0000 ohms / layout unit
+Wire capacitance: 0.2000 fF / layout unit
+Via resistance: 5.0000 ohms
+Via capacitance: 0.1500 fF
+Assumed external output load: 2.0000 fF
+
+COMBINED DESIGN RESULTS
+
+Real hardware designs: 5
+Electrical net load estimates: 174
+Driver-to-sink delay estimates: 311
+
+ACTUAL ALU V17 GEOMETRY
+
+Electrical nets: 130
+Total sink connections: 245
+Actual routed sink paths: 195
+Open sink connections: 50
+
+Unique routed wire length: 5017
+Unique routed vias: 686
+Modeled routed wire capacitance: 1106.3000 fF
+
+MODELED DELAY RESULTS
+
+Maximum Manhattan-estimated arc delay: 6.544800 ps
+Maximum routed-geometry arc delay: 36.696000 ps
+Average routed-geometry arc delay: 3.109394 ps
+
+VALIDATION
+
+V17 connectivity: 79.5918%
+V17 connected sink identities: MATCHED
+V17 short circuits: 0
+V17 integrity errors: 0
+
+Open sink physical delays: UNAVAILABLE
+Logical fallback estimates: AVAILABLE
+
+Routed paths use minimum resistance search.
+Shared routed edges are counted only once.
+Logical wire load uses a point-to-point star estimate.
+Path delay is a simplified lumped RC approximation.
+Off-path branch effects are not modeled in arc delay.
+Physical technology extraction: NOT PERFORMED
+Static timing analysis: NOT PERFORMED
+Chip-wide critical path: NOT CALCULATED
+Routing modification: NOT PERFORMED
+Manufacturing sign-off: NOT PERFORMED
+
+Passed tests: 40
+Failed tests: 0
+
+Execution time: 3347.348 ms

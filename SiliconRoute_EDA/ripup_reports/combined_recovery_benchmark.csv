@@ -1,0 +1,3 @@
+Module,Layers,Total_Nets,Before_Routed,After_Routed,Before_Open,After_Open,Before_Connected,After_Connected,Before_Failed,After_Failed,Before_Connectivity,After_Connectivity,Connectivity_Gain_PP,Recovered_Sinks,Recovered_Nets,Before_Wire,After_Wire,Before_Vias,After_Vias,Attempts,Accepted,Rollbacks,Short_Circuits,Integrity_Valid,Completion,Recovery_ms
+"alu_4bit",2,130,25,25,105,105,80,80,165,165,"32.6531","32.6531","0.0000",0,0,1775,1775,85,85,120,0,120,0,true,"INCOMPLETE","3959.1923"
+"alu_4bit",4,130,36,36,94,94,98,99,147,146,"40.0000","40.4082","0.4082",1,0,2506,2549,194,202,120,1,119,0,true,"INCOMPLETE","9678.6623"

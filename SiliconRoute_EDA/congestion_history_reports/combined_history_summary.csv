@@ -1,0 +1,3 @@
+Module,Layers,Observations,Historical_Hotspots,Active_Hotspots,Historical_Blocking_Nets,Recurring_Hotspots,Recurring_Nets,Total_Conflict_Hits,Current_Conflict_Hits,Total_Node_Penalty,Total_Net_Penalty,History_Valid
+"alu_4bit",2,1,296,296,33,0,0,883,883,1766.0000,2674.1250,true
+"alu_4bit",4,1,246,246,39,0,0,328,328,656.0000,782.2500,true

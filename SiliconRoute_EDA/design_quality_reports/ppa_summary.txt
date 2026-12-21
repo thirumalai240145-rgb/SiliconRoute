@@ -1,0 +1,383 @@
+SILICONROUTE V18 - DESIGN QUALITY REPORT
+
+==========================================
+DESIGN QUALITY ANALYSIS
+==========================================
+Module: simple_and
+Mode: LOGICAL_ESTIMATE
+Physical gates: 1
+Electrical nets: 3
+Physical pins: 6
+
+AREA ANALYSIS
+------------------------------------------
+Die dimensions: 10 x 11
+Die area: 110
+Total cell area: 9
+Unoccupied die area: 101
+Die utilization: 8.1818%
+Placement HPWL: 17.0000
+
+PERFORMANCE ANALYSIS
+------------------------------------------
+Timing budget: 1000.0000 ps
+Available timing endpoints: 1
+Unavailable timing endpoints: 0
+Timing coverage: 100.0000%
+Maximum available endpoint delay: 24.1248 ps
+Complete modeled critical delay: 24.1248 ps
+Estimated reciprocal delay frequency: 41.4511 GHz
+Worst available output slack: 975.8752 ps
+Violating available endpoints: 0
+Timing status: MODELED_BUDGET_MET
+
+POWER ANALYSIS
+------------------------------------------
+Assumed voltage: 1.0000 V
+Assumed switching activity: 0.2000
+Assumed operating frequency: 1.0000 GHz
+Modeled dynamic power: 1.5600 uW
+Modeled full-cell leakage: 0.0750 uW
+Modeled power subtotal: 1.6350 uW
+Power status: FULL_LOGICAL_POWER_ESTIMATE
+
+COMBINED PPA METRICS
+------------------------------------------
+Power-delay product: 39.4440 aJ
+Cell area-delay product: 217.1232 abstract area-unit ps
+Modeled power density: 0.1817 uW / abstract area-unit
+Energy per reference cycle: 1.6350 fJ
+
+CONNECTIVITY
+------------------------------------------
+Modeled sink endpoints: 3 / 3
+Actual routing connectivity: NOT ASSESSED IN LOGICAL MODE
+
+FINAL QUALITY ASSESSMENT
+------------------------------------------
+PPA accounting: PASSED
+Status: LOGICAL_PPA_ESTIMATE
+Execution time: 21.9364 ms
+Layout units: ABSTRACT
+Technology model: ABSTRACT
+Power activity: ASSUMED
+Technology sign-off: NOT PERFORMED
+
+==========================================
+DESIGN QUALITY ANALYSIS
+==========================================
+Module: half_adder
+Mode: LOGICAL_ESTIMATE
+Physical gates: 2
+Electrical nets: 4
+Physical pins: 10
+
+AREA ANALYSIS
+------------------------------------------
+Die dimensions: 12 x 15
+Die area: 180
+Total cell area: 24
+Unoccupied die area: 156
+Die utilization: 13.3333%
+Placement HPWL: 45.0000
+
+PERFORMANCE ANALYSIS
+------------------------------------------
+Timing budget: 1000.0000 ps
+Available timing endpoints: 2
+Unavailable timing endpoints: 0
+Timing coverage: 100.0000%
+Maximum available endpoint delay: 37.4960 ps
+Complete modeled critical delay: 37.4960 ps
+Estimated reciprocal delay frequency: 26.6695 GHz
+Worst available output slack: 962.5040 ps
+Violating available endpoints: 0
+Timing status: MODELED_BUDGET_MET
+
+POWER ANALYSIS
+------------------------------------------
+Assumed voltage: 1.0000 V
+Assumed switching activity: 0.2000
+Assumed operating frequency: 1.0000 GHz
+Modeled dynamic power: 4.2400 uW
+Modeled full-cell leakage: 0.1850 uW
+Modeled power subtotal: 4.4250 uW
+Power status: FULL_LOGICAL_POWER_ESTIMATE
+
+COMBINED PPA METRICS
+------------------------------------------
+Power-delay product: 165.9198 aJ
+Cell area-delay product: 899.9040 abstract area-unit ps
+Modeled power density: 0.1844 uW / abstract area-unit
+Energy per reference cycle: 4.4250 fJ
+
+CONNECTIVITY
+------------------------------------------
+Modeled sink endpoints: 6 / 6
+Actual routing connectivity: NOT ASSESSED IN LOGICAL MODE
+
+FINAL QUALITY ASSESSMENT
+------------------------------------------
+PPA accounting: PASSED
+Status: LOGICAL_PPA_ESTIMATE
+Execution time: 0.3211 ms
+Layout units: ABSTRACT
+Technology model: ABSTRACT
+Power activity: ASSUMED
+Technology sign-off: NOT PERFORMED
+
+==========================================
+DESIGN QUALITY ANALYSIS
+==========================================
+Module: full_adder
+Mode: LOGICAL_ESTIMATE
+Physical gates: 5
+Electrical nets: 8
+Physical pins: 20
+
+AREA ANALYSIS
+------------------------------------------
+Die dimensions: 15 x 18
+Die area: 270
+Total cell area: 48
+Unoccupied die area: 222
+Die utilization: 17.7778%
+Placement HPWL: 116.0000
+
+PERFORMANCE ANALYSIS
+------------------------------------------
+Timing budget: 1000.0000 ps
+Available timing endpoints: 2
+Unavailable timing endpoints: 0
+Timing coverage: 100.0000%
+Maximum available endpoint delay: 77.1168 ps
+Complete modeled critical delay: 77.1168 ps
+Estimated reciprocal delay frequency: 12.9673 GHz
+Worst available output slack: 922.8832 ps
+Violating available endpoints: 0
+Timing status: MODELED_BUDGET_MET
+
+POWER ANALYSIS
+------------------------------------------
+Assumed voltage: 1.0000 V
+Assumed switching activity: 0.2000
+Assumed operating frequency: 1.0000 GHz
+Modeled dynamic power: 9.0400 uW
+Modeled full-cell leakage: 0.3850 uW
+Modeled power subtotal: 9.4250 uW
+Power status: FULL_LOGICAL_POWER_ESTIMATE
+
+COMBINED PPA METRICS
+------------------------------------------
+Power-delay product: 726.8258 aJ
+Cell area-delay product: 3701.6064 abstract area-unit ps
+Modeled power density: 0.1964 uW / abstract area-unit
+Energy per reference cycle: 9.4250 fJ
+
+CONNECTIVITY
+------------------------------------------
+Modeled sink endpoints: 12 / 12
+Actual routing connectivity: NOT ASSESSED IN LOGICAL MODE
+
+FINAL QUALITY ASSESSMENT
+------------------------------------------
+PPA accounting: PASSED
+Status: LOGICAL_PPA_ESTIMATE
+Execution time: 1.4689 ms
+Layout units: ABSTRACT
+Technology model: ABSTRACT
+Power activity: ASSUMED
+Technology sign-off: NOT PERFORMED
+
+==========================================
+DESIGN QUALITY ANALYSIS
+==========================================
+Module: ripple_carry_adder
+Mode: LOGICAL_ESTIMATE
+Physical gates: 20
+Electrical nets: 29
+Physical pins: 74
+
+AREA ANALYSIS
+------------------------------------------
+Die dimensions: 24 x 30
+Die area: 720
+Total cell area: 192
+Unoccupied die area: 528
+Die utilization: 26.6667%
+Placement HPWL: 518.0000
+
+PERFORMANCE ANALYSIS
+------------------------------------------
+Timing budget: 1000.0000 ps
+Available timing endpoints: 5
+Unavailable timing endpoints: 0
+Timing coverage: 100.0000%
+Maximum available endpoint delay: 205.4768 ps
+Complete modeled critical delay: 205.4768 ps
+Estimated reciprocal delay frequency: 4.8667 GHz
+Worst available output slack: 794.5232 ps
+Violating available endpoints: 0
+Timing status: MODELED_BUDGET_MET
+
+POWER ANALYSIS
+------------------------------------------
+Assumed voltage: 1.0000 V
+Assumed switching activity: 0.2000
+Assumed operating frequency: 1.0000 GHz
+Modeled dynamic power: 36.9200 uW
+Modeled full-cell leakage: 1.5400 uW
+Modeled power subtotal: 38.4600 uW
+Power status: FULL_LOGICAL_POWER_ESTIMATE
+
+COMBINED PPA METRICS
+------------------------------------------
+Power-delay product: 7902.6377 aJ
+Cell area-delay product: 39451.5456 abstract area-unit ps
+Modeled power density: 0.2003 uW / abstract area-unit
+Energy per reference cycle: 38.4600 fJ
+
+CONNECTIVITY
+------------------------------------------
+Modeled sink endpoints: 45 / 45
+Actual routing connectivity: NOT ASSESSED IN LOGICAL MODE
+
+FINAL QUALITY ASSESSMENT
+------------------------------------------
+PPA accounting: PASSED
+Status: LOGICAL_PPA_ESTIMATE
+Execution time: 1.7318 ms
+Layout units: ABSTRACT
+Technology model: ABSTRACT
+Power activity: ASSUMED
+Technology sign-off: NOT PERFORMED
+
+==========================================
+DESIGN QUALITY ANALYSIS
+==========================================
+Module: alu_4bit
+Mode: LOGICAL_ESTIMATE
+Physical gates: 119
+Electrical nets: 130
+Physical pins: 375
+
+AREA ANALYSIS
+------------------------------------------
+Die dimensions: 64 x 45
+Die area: 2880
+Total cell area: 1017
+Unoccupied die area: 1863
+Die utilization: 35.3125%
+Placement HPWL: 3762.0000
+
+PERFORMANCE ANALYSIS
+------------------------------------------
+Timing budget: 1000.0000 ps
+Available timing endpoints: 7
+Unavailable timing endpoints: 0
+Timing coverage: 100.0000%
+Maximum available endpoint delay: 385.3244 ps
+Complete modeled critical delay: 385.3244 ps
+Estimated reciprocal delay frequency: 2.5952 GHz
+Worst available output slack: 614.6756 ps
+Violating available endpoints: 0
+Timing status: MODELED_BUDGET_MET
+
+POWER ANALYSIS
+------------------------------------------
+Assumed voltage: 1.0000 V
+Assumed switching activity: 0.2000
+Assumed operating frequency: 1.0000 GHz
+Modeled dynamic power: 329.0000 uW
+Modeled full-cell leakage: 8.2700 uW
+Modeled power subtotal: 337.2700 uW
+Power status: FULL_LOGICAL_POWER_ESTIMATE
+
+COMBINED PPA METRICS
+------------------------------------------
+Power-delay product: 129958.3604 aJ
+Cell area-delay product: 391874.9148 abstract area-unit ps
+Modeled power density: 0.3316 uW / abstract area-unit
+Energy per reference cycle: 337.2700 fJ
+
+CONNECTIVITY
+------------------------------------------
+Modeled sink endpoints: 245 / 245
+Actual routing connectivity: NOT ASSESSED IN LOGICAL MODE
+
+FINAL QUALITY ASSESSMENT
+------------------------------------------
+PPA accounting: PASSED
+Status: LOGICAL_PPA_ESTIMATE
+Execution time: 2.3960 ms
+Layout units: ABSTRACT
+Technology model: ABSTRACT
+Power activity: ASSUMED
+Technology sign-off: NOT PERFORMED
+
+==========================================
+DESIGN QUALITY ANALYSIS
+==========================================
+Module: alu_4bit
+Mode: ROUTED_STRICT
+Physical gates: 119
+Electrical nets: 130
+Physical pins: 375
+
+AREA ANALYSIS
+------------------------------------------
+Die dimensions: 64 x 45
+Die area: 2880
+Total cell area: 1017
+Unoccupied die area: 1863
+Die utilization: 35.3125%
+Placement HPWL: 3762.0000
+
+PERFORMANCE ANALYSIS
+------------------------------------------
+Timing budget: 1000.0000 ps
+Available timing endpoints: 0
+Unavailable timing endpoints: 7
+Timing coverage: 0.0000%
+Maximum available endpoint delay: N/A ps
+Complete modeled critical delay: N/A ps
+Estimated reciprocal delay frequency: N/A GHz
+Worst available output slack: N/A ps
+Violating available endpoints: 0
+Timing status: INCOMPLETE_PHYSICAL_TIMING
+
+POWER ANALYSIS
+------------------------------------------
+Assumed voltage: 1.0000 V
+Assumed switching activity: 0.2000
+Assumed operating frequency: 1.0000 GHz
+Modeled dynamic power: 267.2800 uW
+Modeled full-cell leakage: 8.2700 uW
+Modeled power subtotal: 275.5500 uW
+Power status: PARTIAL_ROUTED_RESOURCE_ESTIMATE
+
+COMBINED PPA METRICS
+------------------------------------------
+Power-delay product: N/A aJ
+Cell area-delay product: N/A abstract area-unit ps
+Modeled power density: N/A uW / abstract area-unit
+Energy per reference cycle: N/A fJ
+
+CONNECTIVITY
+------------------------------------------
+Modeled sink endpoints: 195 / 245
+Actual routing connectivity: 79.5918%
+Disconnected sinks: 50
+Routed wire length: 5017
+Routed vias: 686
+
+FINAL QUALITY ASSESSMENT
+------------------------------------------
+PPA accounting: PASSED
+Status: INCOMPLETE_ROUTED_PPA
+Execution time: 3.8717 ms
+Layout units: ABSTRACT
+Technology model: ABSTRACT
+Power activity: ASSUMED
+Technology sign-off: NOT PERFORMED
+Complete PPA metrics withheld because physical coverage is incomplete.

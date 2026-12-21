@@ -1,0 +1,93 @@
+==========================================
+SILICONROUTE V17 - FINAL INTEGRATION REPORT
+==========================================
+
+STANDARD ROUTING REGRESSION
+------------------------------------------
+Module                   Gates  Nets Standard %
+simple_and                   1     3 100.0000%
+half_adder                   2     4 100.0000%
+full_adder                   5     8 100.0000%
+ripple_carry_adder          20    29  60.0000%
+alu_4bit                   119   130  32.6531%
+
+ACTUAL ALU V17 CLOSURE RESULT
+------------------------------------------
+Physical gates: 119
+Electrical nets: 130
+Physical pins: 375
+External terminals: 18
+Die dimensions: 64 x 45
+Metal layers: 4
+Total sinks: 245
+Connected sinks: 195
+Disconnected sinks: 50
+Complete nets: 96
+Open nets: 34
+Wire length: 5017
+Vias: 686
+Occupied routing resources: 5817
+Over-cell routing resources: 1185
+
+CONNECTIVITY PROGRESSION
+------------------------------------------
+V13 two-layer baseline: 32.6531%
+V13 four-layer baseline: 40.0000%
+V14 negotiated routing: 46.1224%
+V15 joint optimization: 55.9184%
+V16 access-aware routing: 60.0000%
+V16 resource optimization: 74.2857%
+V17 negotiated closure: 75.5102%
+V17 multi-net recovery: 79.5918%
+V17 final closure: 79.5918%
+Gain over V16: 5.3061 percentage points
+Gain over original V13: 46.9388 percentage points
+Net additional connected sinks over V13: 115
+
+REMAINING FAILURES
+------------------------------------------
+CONNECTED: 195
+STATIC_TOPOLOGY_DISCONNECTED: 0
+BOTH_ENDPOINTS_ISOLATED: 6
+SOURCE_TREE_ISOLATED: 10
+SINK_ISOLATED: 33
+GLOBAL_OCCUPANCY_CONFLICT: 1
+AVAILABLE_BUT_UNROUTED: 0
+UNCLASSIFIED: 0
+
+COMBINED HARDWARE STATISTICS
+------------------------------------------
+Real hardware designs: 5
+Combined physical gates: 147
+Combined electrical nets: 174
+Combined physical pins: 485
+Combined external terminals: 44
+Combined sink endpoints: 311
+Combined physical cell area: 1290
+
+PERFORMANCE BENCHMARKING
+------------------------------------------
+Warm-up executions per group: 1
+Measured executions per group: 3
+Total measured executions: 18
+Standard benchmark scope: Routing and independent validation
+V17 benchmark scope: Saved-route independent validation replay
+Full V17 optimization runtime not measured in this test.
+
+FINAL VALIDATION
+------------------------------------------
+Short circuits: 0
+Integrity errors: 0
+Closure status: VALID_INCOMPLETE
+Routing completion: INCOMPLETE
+Previous tracked files preserved: YES
+Technology-specific DRC: NOT PERFORMED
+Manufacturing sign-off: NOT PERFORMED
+Layout units: ABSTRACT
+
+INTEGRATION TEST RESULTS
+------------------------------------------
+Total tests: 98
+Passed tests: 98
+Failed tests: 0
+Execution time before exports: 12.3687 seconds

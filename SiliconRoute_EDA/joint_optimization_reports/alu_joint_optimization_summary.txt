@@ -1,0 +1,60 @@
+==========================================
+SILICONROUTE V15 - JOINT PLACEMENT ROUTING OPTIMIZATION
+==========================================
+
+Module: alu_4bit
+Candidates evaluated: 3
+Selected placement: OPTIMIZED_PLACEMENT
+Selected negotiation strategy: GLOBAL_LEGALIZATION_ROUND_5
+
+HISTORICAL V14 REFERENCE
+------------------------------------------
+Connected sinks: 113 / 245
+Fully routed nets: 39 / 130
+Connectivity: 46.1224%
+Control reproduction: MATCHED
+
+CANDIDATE BENCHMARK RESULTS
+------------------------------------------
+Candidate                   Standard  Recovered    Final %     Nets
+ORIGINAL_PLACEMENT          40.0000%   40.4082%   46.1224%       39
+OPTIMIZED_PLACEMENT         50.2041%   51.4286%   55.9184%       48
+ALTERNATIVE_SEARCH          42.8571%   47.7551%   55.9184%       44
+
+SELECTED RESULT
+------------------------------------------
+Physical gates: 119
+Physical pins: 375
+Electrical nets: 130
+HPWL: 3762
+Placement cost: 0.6805235481228413
+Connected sinks: 137
+Disconnected sinks: 108
+Fully routed nets: 48
+Open nets: 82
+Wire length: 3309
+Vias: 394
+Control connectivity: 46.1224%
+Selected connectivity: 55.9184%
+Gain against control: 9.7959 percentage points
+Gain against historical V14: 9.7959 percentage points
+Newly connected sink identities: 54
+Lost sink identities: 30
+Net connected sink gain: 24
+Negotiation searches: 3639
+Expanded routing nodes: 5237126
+
+FINAL VALIDATION
+------------------------------------------
+Short circuits: 0
+Integrity errors: 0
+Independent validation: PASSED
+Historical threshold: MET
+Routing completion: INCOMPLETE
+Final assessment: V14_CONNECTIVITY_EXCEEDED
+Aggregate connectivity regression: NOT ACCEPTED
+Individual sink identities may change during global optimization.
+Previous V14 files: PRESERVED
+Global optimum: NOT GUARANTEED
+Manufacturing sign-off: NOT PERFORMED
+Total execution time: 79.742 seconds

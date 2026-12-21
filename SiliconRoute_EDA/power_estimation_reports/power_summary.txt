@@ -1,0 +1,85 @@
+SILICONROUTE V18 - POWER ESTIMATION ENGINE
+
+==========================================
+POWER ESTIMATION RESULT
+==========================================
+Module: alu_4bit
+Mode: LOGICAL_ESTIMATE
+Scenario: NOMINAL
+Physical cells: 119
+Electrical nets: 130
+Voltage: 1.0000 V
+Frequency: 1.0000 GHz
+Assumed switching activity: 0.2000
+
+CAPACITANCE ANALYSIS
+------------------------------------------
+Receiver capacitance: 289.4000 fF
+Wire capacitance: 1355.6000 fF
+Total modeled capacitance: 1645.0000 fF
+
+POWER BREAKDOWN
+------------------------------------------
+Receiver dynamic power: 57.8800 uW
+Wire dynamic power: 271.1200 uW
+Total modeled dynamic power: 329.0000 uW
+Full-design modeled cell leakage: 8.2700 uW
+Modeled power subtotal: 337.2700 uW
+Energy per reference cycle: 337.2700 fJ
+
+COVERAGE AND VALIDATION
+------------------------------------------
+Modeled sink endpoints: 245 / 245
+Sink modeling coverage: 100.0000%
+Power accounting: PASSED
+Status: FULL_LOGICAL_POWER_ESTIMATE
+Execution time: 0.3600 ms
+
+Technology model: ABSTRACT
+Switching activity: ASSUMED, NOT SIMULATED
+Cell internal dynamic power: NOT MODELED
+Glitch power: NOT MODELED
+Manufacturing power sign-off: NOT PERFORMED
+
+==========================================
+POWER ESTIMATION RESULT
+==========================================
+Module: alu_4bit
+Mode: ROUTED_RESOURCE_ESTIMATE
+Scenario: NOMINAL
+Physical cells: 119
+Electrical nets: 130
+Voltage: 1.0000 V
+Frequency: 1.0000 GHz
+Assumed switching activity: 0.2000
+
+CAPACITANCE ANALYSIS
+------------------------------------------
+Receiver capacitance: 230.1000 fF
+Wire capacitance: 1106.3000 fF
+Total modeled capacitance: 1336.4000 fF
+
+POWER BREAKDOWN
+------------------------------------------
+Receiver dynamic power: 46.0200 uW
+Wire dynamic power: 221.2600 uW
+Total modeled dynamic power: 267.2800 uW
+Full-design modeled cell leakage: 8.2700 uW
+Modeled power subtotal: 275.5500 uW
+Energy per reference cycle: 275.5500 fJ
+
+COVERAGE AND VALIDATION
+------------------------------------------
+Modeled sink endpoints: 195 / 245
+Sink modeling coverage: 79.5918%
+Power accounting: PASSED
+Status: PARTIAL_ROUTED_RESOURCE_ESTIMATE
+Execution time: 0.5953 ms
+
+Technology model: ABSTRACT
+Switching activity: ASSUMED, NOT SIMULATED
+Cell internal dynamic power: NOT MODELED
+Glitch power: NOT MODELED
+Manufacturing power sign-off: NOT PERFORMED
+Includes routed-resource switching power and full-design leakage.
+Not a complete functional-chip power measurement.

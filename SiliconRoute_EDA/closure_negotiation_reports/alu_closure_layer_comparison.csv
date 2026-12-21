@@ -1,0 +1,5 @@
+Layer,Capacity,Original_Occupied,Final_Legal_Occupied,Best_Soft_Occupied,Best_Soft_Demand,Best_Soft_Overuse,Best_Soft_Excess
+"0","2220","1349","1322","1585","1661","75","76"
+"1","1863","1017","970","1120","1137","17","17"
+"2","2880","1431","1509","1701","1713","12","12"
+"3","2880","1264","1349","1562","1565","3","3"

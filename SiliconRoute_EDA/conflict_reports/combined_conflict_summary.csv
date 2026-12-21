@@ -1,0 +1,3 @@
+Module,Layers,Total_Nets,Routed_Nets,Connected_Sinks,Failed_Sinks,Sink_Connectivity,Analyzed_Sinks,Occupancy_Conflicts,Static_Disconnections,No_Occupancy_Conflict,Search_Limits,Unique_Blocking_Nets,Affected_Nets,Low,Medium,High,Critical,Blocked_Node_Hits,Average_Blocking_Nets,Expanded_Nodes,Analysis_ms
+"alu_4bit",2,130,25,80,165,32.6531,165,165,0,0,0,33,105,18,23,63,61,883,3.8242,347003,482.693
+"alu_4bit",4,130,36,98,147,40.0000,147,147,0,0,0,39,94,46,55,45,1,328,2.0816,780119,861.243

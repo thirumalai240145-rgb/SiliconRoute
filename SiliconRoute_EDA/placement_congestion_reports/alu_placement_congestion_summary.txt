@@ -1,0 +1,70 @@
+
+==========================================
+
+SILICONROUTE V15 - PLACEMENT CONGESTION ANALYSIS
+
+DAY 16 - STEP 1
+
+==========================================
+
+Module: alu_4bit
+Routing grid: 64 x 45
+Metal layers: 4
+Physical gates: 119
+Electrical nets: 130
+Physical pins: 375
+Connected sinks: 113
+Disconnected sinks: 132
+Complete nets: 39
+Reference connectivity: 46.1224%
+Legal wire length: 2851
+Legal vias: 314
+Resource history records: 7509
+Tile size: 8 x 8
+Spatial tiles: 48
+Analyzed cells: 119
+Nonblocked routing nodes: 7809
+Temporary overused nodes: 1337
+Temporary excess demand: 1380
+Pin neighborhood radius: 4
+
+TOP 10 CELL CONGESTION PRIORITIES
+------------------------------------------
+1. $abc$493$blif$493$99 | Score: 68.4676 | Own failed sinks: 2 | Incident failed sinks: 3
+2. $abc$493$blif$493$101 | Score: 66.4714 | Own failed sinks: 2 | Incident failed sinks: 4
+3. $abc$493$blif$493$106 | Score: 65.8053 | Own failed sinks: 2 | Incident failed sinks: 3
+4. $abc$493$blif$493$26 | Score: 64.1162 | Own failed sinks: 2 | Incident failed sinks: 5
+5. $abc$493$blif$493$118 | Score: 63.9487 | Own failed sinks: 2 | Incident failed sinks: 3
+6. $abc$493$blif$493$103 | Score: 63.8133 | Own failed sinks: 2 | Incident failed sinks: 3
+7. $abc$493$blif$493$64 | Score: 63.3720 | Own failed sinks: 2 | Incident failed sinks: 3
+8. $abc$493$blif$493$2 | Score: 62.9824 | Own failed sinks: 2 | Incident failed sinks: 7
+9. $abc$493$blif$493$63 | Score: 62.7024 | Own failed sinks: 2 | Incident failed sinks: 3
+10. $abc$493$blif$493$92 | Score: 61.8578 | Own failed sinks: 2 | Incident failed sinks: 7
+
+TOP 10 CONGESTED TILES
+------------------------------------------
+1. T3_3 | Origin: (24,24) | Score: 43.1818 | Overused nodes: 71
+2. T2_3 | Origin: (16,24) | Score: 40.4613 | Overused nodes: 69
+3. T3_1 | Origin: (24,8) | Score: 34.8150 | Overused nodes: 45
+4. T4_2 | Origin: (32,16) | Score: 34.7534 | Overused nodes: 43
+5. T0_2 | Origin: (0,16) | Score: 34.4319 | Overused nodes: 54
+6. T2_2 | Origin: (16,16) | Score: 33.9474 | Overused nodes: 34
+7. T4_1 | Origin: (32,8) | Score: 33.2768 | Overused nodes: 50
+8. T0_1 | Origin: (0,8) | Score: 33.0850 | Overused nodes: 45
+9. T3_2 | Origin: (24,16) | Score: 32.4242 | Overused nodes: 39
+10. T2_1 | Origin: (16,8) | Score: 32.0573 | Overused nodes: 39
+
+LAYER PRESSURE
+------------------------------------------
+M1 | Occupied nodes: 1072 | Temporary overuse: 372 | Historical cost: 14792
+M2 | Occupied nodes: 691 | Temporary overuse: 376 | Historical cost: 12688
+M3 | Occupied nodes: 860 | Temporary overuse: 326 | Historical cost: 10086
+M4 | Occupied nodes: 591 | Temporary overuse: 263 | Historical cost: 7775
+
+Cell anchor: pin-coordinate centroid
+Pressure scores: heuristic priorities
+Temporary overuse is not a legal-layout short
+Placement relocation: NOT PERFORMED
+Previous routing: PRESERVED
+Manufacturing sign-off: NOT PERFORMED
+Analysis time: 274.3131 ms

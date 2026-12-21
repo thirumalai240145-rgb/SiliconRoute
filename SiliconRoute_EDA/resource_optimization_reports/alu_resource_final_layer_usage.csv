@@ -1,0 +1,5 @@
+Layer,Available_Nodes,Initial_Wire_Nodes,Final_Wire_Nodes,Used_Overcell_Nodes
+"0","2220","1342","1349","0"
+"1","1863","1026","1017","0"
+"2","2880","1130","1431","324"
+"3","2880","820","1264","299"

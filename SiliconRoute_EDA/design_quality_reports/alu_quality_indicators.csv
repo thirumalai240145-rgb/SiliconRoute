@@ -1,0 +1,11 @@
+Indicator,Value,Unit,Scope
+"Physical_Cells","119","count","V17 placement"
+"Total_Cell_Area","1017","abstract area-unit","V17 placement"
+"Connected_Sinks","195","count","V17 routing"
+"Disconnected_Sinks","50","count","V17 routing"
+"Routing_Connectivity","79.59183673469387","percent","V17 routing"
+"Logical_Critical_Delay","385.32439999999997","ps","Abstract logical estimate"
+"Logical_Power_Delay_Product","129958.360388","aJ","Abstract logical estimate"
+"Routed_Power_Subtotal","275.55","uW","Partial routed resources and full leakage"
+"Physical_PPA_Completion","false","boolean","Abstract routing model"
+"Technology_Signoff","NOT_PERFORMED","","Manufacturing"

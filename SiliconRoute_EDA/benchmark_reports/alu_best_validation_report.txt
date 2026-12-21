@@ -1,0 +1,205 @@
+==========================================
+SILICONROUTE V13 - ROUTING VALIDATION
+==========================================
+Hardware: alu_4bit
+Validation status: INVALID
+Physical pins: 375
+Electrical nets: 130
+Routable nets: 130
+Fully connected nets: 36
+Expected sinks: 245
+Connected sinks: 98
+Disconnected sinks: 147
+Connectivity: 40.00%
+
+GEOMETRY AND ELECTRICAL CHECKS
+------------------------------------------
+Short circuits: 0
+Open nets: 94
+Illegal wires: 0
+Illegal vias: 0
+Obstacle violations: 0
+Verified wire length: 2506
+Verified vias: 194
+Errors: 147
+Warnings: 0
+Validation time: 26.931 ms
+
+VIOLATION DISTRIBUTION
+------------------------------------------
+SHORT_CIRCUIT: 0
+OPEN_NET: 147
+OUT_OF_BOUNDS: 0
+ILLEGAL_WIRE: 0
+ILLEGAL_VIA: 0
+OBSTACLE_VIOLATION: 0
+FOREIGN_PIN_ACCESS: 0
+OWNERSHIP_MISMATCH: 0
+MISSING_WIRE: 0
+ORPHAN_WIRE: 0
+DISCONNECTED_FRAGMENT: 0
+DUPLICATE_NET: 0
+MISSING_NET: 0
+UNKNOWN_NET: 0
+PIN_MISMATCH: 0
+CONNECTIVITY_MISMATCH: 0
+STATUS_MISMATCH: 0
+WIRE_LENGTH_MISMATCH: 0
+VIA_COUNT_MISMATCH: 0
+GRID_INTEGRITY_ERROR: 0
+INVALID_PHYSICAL_NETLIST: 0
+UNSUPPORTED_NET: 0
+
+DETAILED ISSUES
+------------------------------------------
+ERROR | OPEN_NET | b[1] | (24, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$24.B[0]
+ERROR | OPEN_NET | b[1] | (11, 15, M1) | No legal electrical path from driver to $abc$493$blif$493$25.B[0]
+ERROR | OPEN_NET | opcode[0] | (27, 16, M1) | No legal electrical path from driver to $abc$493$blif$493$40.A[0]
+ERROR | OPEN_NET | b[2] | (20, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$23.B[0]
+ERROR | OPEN_NET | b[2] | (43, 19, M1) | No legal electrical path from driver to $abc$493$blif$493$75.B[0]
+ERROR | OPEN_NET | $abc$493$new_n38 | (33, 8, M1) | No legal electrical path from driver to $abc$493$blif$493$22.A[0]
+ERROR | OPEN_NET | $abc$493$new_n38 | (3, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$38.A[0]
+ERROR | OPEN_NET | $abc$493$new_n38 | (35, 16, M1) | No legal electrical path from driver to $abc$493$blif$493$43.A[0]
+ERROR | OPEN_NET | $abc$493$new_n38 | (35, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$57.A[0]
+ERROR | OPEN_NET | $abc$493$new_n60 | (40, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$104.B[0]
+ERROR | OPEN_NET | $abc$493$new_n60 | (39, 16, M1) | No legal electrical path from driver to $abc$493$blif$493$44.A[0]
+ERROR | OPEN_NET | $abc$493$new_n60 | (23, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$76.A[0]
+ERROR | OPEN_NET | $abc$493$new_n60 | (44, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$93.B[0]
+ERROR | OPEN_NET | $abc$493$new_n51 | (23, 11, M1) | No legal electrical path from driver to $abc$493$blif$493$102.B[0]
+ERROR | OPEN_NET | $abc$493$new_n51 | (31, 15, M1) | No legal electrical path from driver to $abc$493$blif$493$42.B[0]
+ERROR | OPEN_NET | $abc$493$new_n65 | (16, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$47.B[0]
+ERROR | OPEN_NET | $abc$493$new_n65 | (44, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$60.B[0]
+ERROR | OPEN_NET | $abc$493$new_n65 | (20, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$74.B[0]
+ERROR | OPEN_NET | $abc$493$new_n65 | (40, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$91.B[0]
+ERROR | OPEN_NET | $abc$493$new_n80 | (44, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$105.B[0]
+ERROR | OPEN_NET | $abc$493$new_n80 | (48, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$62.B[0]
+ERROR | OPEN_NET | $abc$493$new_n80 | (16, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$73.B[0]
+ERROR | OPEN_NET | $abc$493$new_n80 | (48, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$94.B[0]
+ERROR | OPEN_NET | $abc$493$new_n33 | (54, 3, M1) | No legal electrical path from driver to $abc$493$blif$493$115.B[0]
+ERROR | OPEN_NET | $abc$493$new_n33 | (3, 3, M1) | No legal electrical path from driver to $abc$493$blif$493$17.B[0]
+ERROR | OPEN_NET | $abc$493$new_n33 | (28, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$54.B[0]
+ERROR | OPEN_NET | $abc$493$new_n19 | (54, 4, M1) | No legal electrical path from driver to $abc$493$blif$493$115.A[0]
+ERROR | OPEN_NET | $abc$493$new_n19 | (7, 16, M1) | No legal electrical path from driver to $abc$493$blif$493$2.A[0]
+ERROR | OPEN_NET | $abc$493$new_n19 | (31, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$56.A[0]
+ERROR | OPEN_NET | $abc$493$new_n52 | (52, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$34.B[0]
+ERROR | OPEN_NET | $abc$493$new_n52 | (11, 20, M1) | No legal electrical path from driver to $abc$493$blif$493$58.A[0]
+ERROR | OPEN_NET | $abc$493$new_n52 | (39, 20, M1) | No legal electrical path from driver to $abc$493$blif$493$70.A[0]
+ERROR | OPEN_NET | $abc$493$new_n47 | (15, 15, M1) | No legal electrical path from driver to $abc$493$blif$493$29.B[0]
+ERROR | OPEN_NET | $abc$493$new_n47 | (40, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$30.B[0]
+ERROR | OPEN_NET | $abc$493$new_n47 | (7, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$71.A[0]
+ERROR | OPEN_NET | $abc$493$new_n42 | (15, 16, M1) | No legal electrical path from driver to $abc$493$blif$493$29.A[0]
+ERROR | OPEN_NET | $abc$493$new_n42 | (39, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$30.A[0]
+ERROR | OPEN_NET | $abc$493$new_n42 | (3, 11, M1) | No legal electrical path from driver to $abc$493$blif$493$77.B[0]
+ERROR | OPEN_NET | $abc$493$new_n26 | (47, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$108.A[0]
+ERROR | OPEN_NET | $abc$493$new_n26 | (27, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$26.A[0]
+ERROR | OPEN_NET | $abc$493$new_n26 | (13, 12, M1) | No legal electrical path from driver to $abc$493$blif$493$88.A[0]
+ERROR | OPEN_NET | $abc$493$new_n55 | (11, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$45.A[0]
+ERROR | OPEN_NET | $abc$493$new_n55 | (39, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$59.A[0]
+ERROR | OPEN_NET | $abc$493$new_n20 | (7, 15, M1) | No legal electrical path from driver to $abc$493$blif$493$2.B[0]
+ERROR | OPEN_NET | $abc$493$new_n20 | (27, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$54.A[0]
+ERROR | OPEN_NET | $abc$493$new_n21 | (3, 4, M1) | No legal electrical path from driver to $abc$493$blif$493$17.A[0]
+ERROR | OPEN_NET | $abc$493$new_n21 | (43, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$31.A[0]
+ERROR | OPEN_NET | result[2] | (43, 12, M1) | No legal electrical path from driver to $abc$493$blif$493$112.A[0]
+ERROR | OPEN_NET | $abc$493$new_n77 | (8, 7, M1) | No legal electrical path from driver to $abc$493$blif$493$117.B[0]
+ERROR | OPEN_NET | $abc$493$new_n77 | (40, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$59.B[0]
+ERROR | OPEN_NET | $abc$493$new_n74 | (3, 7, M1) | No legal electrical path from driver to $abc$493$blif$493$116.B[0]
+ERROR | OPEN_NET | $abc$493$new_n74 | (32, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$56.B[0]
+ERROR | OPEN_NET | $abc$493$new_n44 | (28, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$26.B[0]
+ERROR | OPEN_NET | $abc$493$new_n44 | (43, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$93.A[0]
+ERROR | OPEN_NET | $abc$493$new_n56 | (8, 8, M1) | No legal electrical path from driver to $abc$493$blif$493$117.A[0]
+ERROR | OPEN_NET | $abc$493$new_n56 | (4, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$38.B[0]
+ERROR | OPEN_NET | $abc$493$new_n59 | (48, 8, M1) | No legal electrical path from driver to $abc$493$blif$493$41.A[0]
+ERROR | OPEN_NET | $abc$493$new_n59 | (15, 19, M1) | No legal electrical path from driver to $abc$493$blif$493$61.B[0]
+ERROR | OPEN_NET | $abc$493$new_n61 | (12, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$72.B[0]
+ERROR | OPEN_NET | $abc$493$new_n48 | (44, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$31.B[0]
+ERROR | OPEN_NET | $abc$493$new_n48 | (36, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$57.B[0]
+ERROR | OPEN_NET | result[0] | (43, 11, M1) | No legal electrical path from driver to $abc$493$blif$493$112.B[0]
+ERROR | OPEN_NET | $abc$493$new_n43 | (31, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$27.A[0]
+ERROR | OPEN_NET | $abc$493$new_n43 | (18, 11, M1) | No legal electrical path from driver to $abc$493$blif$493$92.B[0]
+ERROR | OPEN_NET | $abc$493$new_n34 | (20, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$48.B[0]
+ERROR | OPEN_NET | $abc$493$new_n46 | (36, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$28.B[0]
+ERROR | OPEN_NET | $abc$493$new_n46 | (31, 19, M1) | No legal electrical path from driver to $abc$493$blif$493$69.B[0]
+ERROR | OPEN_NET | $abc$493$new_n111 | (55, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$98.A[0]
+ERROR | OPEN_NET | $abc$493$new_n89 | (8, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$71.B[0]
+ERROR | OPEN_NET | $abc$493$new_n22 | (3, 16, M1) | No legal electrical path from driver to $abc$493$blif$493$14.A[0]
+ERROR | OPEN_NET | $abc$493$new_n98 | (11, 24, M1) | No legal electrical path from driver to $abc$493$blif$493$83.A[0]
+ERROR | OPEN_NET | $abc$493$new_n63 | (12, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$45.B[0]
+ERROR | OPEN_NET | $abc$493$new_n117 | (27, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$99.B[0]
+ERROR | OPEN_NET | $abc$493$new_n81 | (19, 19, M1) | No legal electrical path from driver to $abc$493$blif$493$63.B[0]
+ERROR | OPEN_NET | $abc$493$new_n85 | (27, 19, M1) | No legal electrical path from driver to $abc$493$blif$493$67.B[0]
+ERROR | OPEN_NET | $abc$493$new_n41 | (55, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$35.A[0]
+ERROR | OPEN_NET | $abc$493$new_n76 | (11, 19, M1) | No legal electrical path from driver to $abc$493$blif$493$58.B[0]
+ERROR | OPEN_NET | $abc$493$new_n83 | (52, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$65.B[0]
+ERROR | OPEN_NET | $abc$493$new_n112 | (19, 24, M1) | No legal electrical path from driver to $abc$493$blif$493$96.A[0]
+ERROR | OPEN_NET | $abc$493$new_n79 | (19, 20, M1) | No legal electrical path from driver to $abc$493$blif$493$63.A[0]
+ERROR | OPEN_NET | $abc$493$new_n108 | (36, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$90.B[0]
+ERROR | OPEN_NET | $abc$493$new_n94 | (24, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$76.B[0]
+ERROR | OPEN_NET | $abc$493$new_n73 | (7, 19, M1) | No legal electrical path from driver to $abc$493$blif$493$55.B[0]
+ERROR | OPEN_NET | $abc$493$new_n124 | (27, 11, M1) | No legal electrical path from driver to $abc$493$blif$493$106.B[0]
+ERROR | OPEN_NET | $abc$493$new_n71 | (24, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$53.B[0]
+ERROR | OPEN_NET | $abc$493$new_n49 | (23, 16, M1) | No legal electrical path from driver to $abc$493$blif$493$37.A[0]
+ERROR | OPEN_NET | $abc$493$new_n78 | (23, 20, M1) | No legal electrical path from driver to $abc$493$blif$493$64.A[0]
+ERROR | OPEN_NET | $abc$493$new_n36 | (12, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$18.B[0]
+ERROR | OPEN_NET | $abc$493$new_n127 | (35, 11, M1) | No legal electrical path from driver to $abc$493$blif$493$109.B[0]
+ERROR | OPEN_NET | $abc$493$new_n129 | (56, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$111.B[0]
+ERROR | OPEN_NET | $abc$493$new_n109 | (23, 24, M1) | No legal electrical path from driver to $abc$493$blif$493$97.A[0]
+ERROR | OPEN_NET | $abc$493$new_n110 | (27, 24, M1) | No legal electrical path from driver to $abc$493$blif$493$99.A[0]
+ERROR | OPEN_NET | $abc$493$new_n123 | (27, 12, M1) | No legal electrical path from driver to $abc$493$blif$493$106.A[0]
+ERROR | OPEN_NET | $abc$493$new_n103 | (28, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$85.B[0]
+ERROR | OPEN_NET | $abc$493$new_n121 | (36, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$103.B[0]
+ERROR | OPEN_NET | $abc$493$new_n136 | (8, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$118.B[0]
+ERROR | OPEN_NET | $abc$493$new_n87 | (27, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$85.A[0]
+ERROR | OPEN_NET | $abc$493$new_n27 | (39, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$104.A[0]
+ERROR | OPEN_NET | $abc$493$new_n28 | (35, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$103.A[0]
+ERROR | OPEN_NET | $abc$493$new_n107 | (27, 3, M1) | No legal electrical path from driver to $abc$493$blif$493$89.B[0]
+ERROR | OPEN_NET | $abc$493$new_n135 | (7, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$118.A[0]
+ERROR | OPEN_NET | $abc$493$new_n122 | (55, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$111.A[0]
+ERROR | OPEN_NET | $abc$493$new_n75 | (51, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$65.A[0]
+ERROR | OPEN_NET | $abc$493$new_n58 | (3, 20, M1) | No legal electrical path from driver to $abc$493$blif$493$52.A[0]
+ERROR | OPEN_NET | $abc$493$new_n90 | (15, 24, M1) | No legal electrical path from driver to $abc$493$blif$493$84.A[0]
+ERROR | OPEN_NET | $abc$493$new_n100 | (7, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$82.B[0]
+ERROR | OPEN_NET | $abc$493$new_n30 | (51, 11, M1) | No legal electrical path from driver to $abc$493$blif$493$12.B[0]
+ERROR | OPEN_NET | $abc$493$new_n37 | (23, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$53.A[0]
+ERROR | OPEN_NET | $abc$493$new_n125 | (39, 12, M1) | No legal electrical path from driver to $abc$493$blif$493$110.A[0]
+ERROR | OPEN_NET | $abc$493$new_n24 | (51, 12, M1) | No legal electrical path from driver to $abc$493$blif$493$12.A[0]
+ERROR | OPEN_NET | $abc$493$new_n116 | (31, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$101.A[0]
+ERROR | OPEN_NET | $abc$493$new_n88 | (39, 19, M1) | No legal electrical path from driver to $abc$493$blif$493$70.B[0]
+ERROR | OPEN_NET | $abc$493$new_n50 | (51, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$34.A[0]
+ERROR | OPEN_NET | $abc$493$new_n45 | (32, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$27.B[0]
+ERROR | OPEN_NET | $abc$493$new_n57 | (8, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$39.B[0]
+ERROR | OPEN_NET | $abc$493$new_n23 | (55, 12, M1) | No legal electrical path from driver to $abc$493$blif$493$13.A[0]
+ERROR | OPEN_NET | $abc$493$new_n23 | (35, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$28.A[0]
+ERROR | OPEN_NET | $abc$493$new_n23 | (55, 31, M1) | No legal electrical path from driver to $abc$493$blif$493$66.A[0]
+ERROR | OPEN_NET | $abc$493$new_n23 | (31, 20, M1) | No legal electrical path from driver to $abc$493$blif$493$69.A[0]
+ERROR | OPEN_NET | $abc$493$new_n23 | (11, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$72.A[0]
+ERROR | OPEN_NET | opcode[1] | (13, 7, M1) | No legal electrical path from driver to $abc$493$blif$493$15.B[0]
+ERROR | OPEN_NET | opcode[1] | (23, 8, M1) | No legal electrical path from driver to $abc$493$blif$493$20.A[0]
+ERROR | OPEN_NET | opcode[1] | (48, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$32.B[0]
+ERROR | OPEN_NET | opcode[1] | (27, 15, M1) | No legal electrical path from driver to $abc$493$blif$493$40.B[0]
+ERROR | OPEN_NET | b[0] | (49, 3, M1) | No legal electrical path from driver to $abc$493$blif$493$10.B[0]
+ERROR | OPEN_NET | b[0] | (35, 19, M1) | No legal electrical path from driver to $abc$493$blif$493$7.B[0]
+ERROR | OPEN_NET | b[0] | (55, 19, M1) | No legal electrical path from driver to $abc$493$blif$493$8.B[0]
+ERROR | OPEN_NET | b[0] | (33, 3, M1) | No legal electrical path from driver to $abc$493$blif$493$9.B[0]
+ERROR | OPEN_NET | b[3] | (44, 4, M1) | No legal electrical path from driver to $abc$493$blif$493$1.A[0]
+ERROR | OPEN_NET | b[3] | (16, 27, M1) | No legal electrical path from driver to $abc$493$blif$493$19.B[0]
+ERROR | OPEN_NET | b[3] | (19, 15, M1) | No legal electrical path from driver to $abc$493$blif$493$36.B[0]
+ERROR | OPEN_NET | $abc$493$new_n40 | (48, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$108.B[0]
+ERROR | OPEN_NET | $abc$493$new_n40 | (3, 12, M1) | No legal electrical path from driver to $abc$493$blif$493$77.A[0]
+ERROR | OPEN_NET | $abc$493$new_n40 | (18, 12, M1) | No legal electrical path from driver to $abc$493$blif$493$92.A[0]
+ERROR | OPEN_NET | $abc$493$new_n67 | (31, 11, M1) | No legal electrical path from driver to $abc$493$blif$493$107.B[0]
+ERROR | OPEN_NET | $abc$493$new_n32 | (3, 15, M1) | No legal electrical path from driver to $abc$493$blif$493$14.B[0]
+ERROR | OPEN_NET | $abc$493$new_n29 | (52, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$11.B[0]
+ERROR | OPEN_NET | $abc$493$new_n29 | (21, 3, M1) | No legal electrical path from driver to $abc$493$blif$493$86.B[0]
+ERROR | OPEN_NET | $abc$493$new_n64 | (55, 16, M1) | No legal electrical path from driver to $abc$493$blif$493$51.A[0]
+ERROR | OPEN_NET | $abc$493$new_n106 | (58, 8, M1) | No legal electrical path from driver to $abc$493$blif$493$100.A[0]
+ERROR | OPEN_NET | $abc$493$new_n66 | (51, 16, M1) | No legal electrical path from driver to $abc$493$blif$493$50.A[0]
+ERROR | OPEN_NET | $abc$493$new_n105 | (32, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$87.B[0]
+ERROR | OPEN_NET | $abc$493$new_n101 | (11, 23, M1) | No legal electrical path from driver to $abc$493$blif$493$83.B[0]
+ERROR | OPEN_NET | $abc$493$new_n114 | (56, 35, M1) | No legal electrical path from driver to $abc$493$blif$493$98.B[0]
+ERROR | OPEN_NET | $abc$493$new_n131 | (47, 11, M1) | No legal electrical path from driver to $abc$493$blif$493$113.B[0]
+ERROR | OPEN_NET | $abc$493$new_n96 | (8, 11, M1) | No legal electrical path from driver to $abc$493$blif$493$81.B[0]
+ERROR | OPEN_NET | $abc$493$new_n97 | (51, 19, M1) | No legal electrical path from driver to $abc$493$blif$493$79.B[0]
+
+Independent graph validation: PERFORMED
+Manufacturing DRC sign-off: NOT PERFORMED
+Timing sign-off: NOT PERFORMED

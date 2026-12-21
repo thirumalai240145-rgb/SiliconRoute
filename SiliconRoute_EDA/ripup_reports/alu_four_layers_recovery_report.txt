@@ -1,0 +1,36 @@
+SILICONROUTE V14 - RIP-UP AND REROUTE
+========================================
+Module: alu_4bit
+Metal layers: 4
+
+Metric                               Before        After
+Fully routed nets                        36           36
+Connected sinks                          98           99
+Failed sinks                            147          146
+Open nets                                94           94
+Wire length                            2506         2549
+Vias                                    194          202
+Sink connectivity                    40.00%       40.41%
+
+RECOVERY ANALYSIS
+Attempts: 120
+Accepted transactions: 1
+Rolled back transactions: 119
+Recovered sinks: 1
+Recovered nets: 0
+Connectivity gain: 0.4082 percentage points
+Open-net reduction: 0.0000%
+
+INDEPENDENT VALIDATION
+Short circuits: 0
+Illegal steps: 0
+Obstacle violations: 0
+Ownership errors: 0
+Connectivity errors: 0
+Accounting errors: 0
+Integrity valid: true
+Routing completion: INCOMPLETE
+Measured improvement: true
+Recovery elapsed time: 9678.662 ms
+
+Manufacturing sign-off: NOT PERFORMED

@@ -1,0 +1,43 @@
+==========================================
+SILICONROUTE V19 - STUDIO PROJECT CATALOG
+==========================================
+Project directory: ~/Documents/SiliconRoute_EDA
+Hardware designs: 5
+Combined gates: 147
+Combined nets: 174
+Combined pins: 485
+Combined sinks: 311
+Combined cell area: 1290
+
+HARDWARE DESIGNS
+------------------------------------------
+simple_and             | Gates=  1 | Nets=  3 | Delay=24.1248 ps | Power=1.6350 uW
+half_adder             | Gates=  2 | Nets=  4 | Delay=37.4960 ps | Power=4.4250 uW
+full_adder             | Gates=  5 | Nets=  8 | Delay=77.1168 ps | Power=9.4250 uW
+ripple_carry_adder     | Gates= 20 | Nets= 29 | Delay=205.4768 ps | Power=38.4600 uW
+alu_4bit               | Gates=119 | Nets=130 | Delay=385.3244 ps | Power=337.2700 uW
+
+ALU REFERENCE RESULTS
+------------------------------------------
+Logical critical delay: 385.3244 ps
+Logical modeled power: 337.2700 uW
+Actual routing connectivity: 79.5918%
+Connected sinks: 195 / 245
+Routing status: INCOMPLETE
+
+DISCOVERED PROJECT ARTIFACTS
+------------------------------------------
+YOSYS_NETLIST: 5
+TEXT_REPORT: 37
+CSV_REPORT: 189
+PNG_VISUALIZATION: 6
+Total artifacts: 237
+Artifact bytes: 12087502
+
+RELEASE SCOPE
+------------------------------------------
+Release type: ACADEMIC EDA PROTOTYPE
+Technology model: ABSTRACT
+Power switching activity: ASSUMED
+ALU physical routing: INCOMPLETE
+Manufacturing sign-off: NOT PERFORMED

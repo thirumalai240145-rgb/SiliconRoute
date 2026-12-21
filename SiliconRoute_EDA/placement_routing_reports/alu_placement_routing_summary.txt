@@ -1,0 +1,63 @@
+==========================================
+SILICONROUTE V15 - PLACEMENT ROUTING BRIDGE
+==========================================
+
+Module: alu_4bit
+Die: 64 x 45
+Metal layers: 4
+Physical gates: 119
+Electrical nets: 130
+Physical pins: 375
+External terminals: 18
+Moved gates: 82
+Moved physical pins: 246
+Added obstacle nodes: 626
+Removed obstacle nodes: 626
+
+HISTORICAL V14 REFERENCE
+------------------------------------------
+Negotiated connectivity: 46.1224%
+Connected sinks: 113
+Failed sinks: 132
+Historical optimizer: NegotiatedCongestionRouter
+
+CONTROLLED ROUTING BENCHMARK
+------------------------------------------
+Metric                            Original     Optimized
+HPWL                             4927.0000     3762.0000
+Manhattan MST                    5534.0000     4195.0000
+Connected sinks                    98.0000      123.0000
+Failed sinks                      147.0000      122.0000
+Fully routed nets                  36.0000       44.0000
+Open nets                          94.0000       86.0000
+Connectivity percent               40.0000       50.2041
+Wire length                      2506.0000     2823.0000
+Vias                              194.0000      270.0000
+Short circuits                      0.0000        0.0000
+Elapsed milliseconds             9922.1533    10052.6104
+
+IMPROVEMENT ANALYSIS
+------------------------------------------
+HPWL reduction: 1165
+HPWL reduction percent: 23.6452%
+Newly connected sink identities: 67
+Lost sink identities: 42
+Net connected sink gain: 25
+Connectivity gain: 10.2041 percentage points
+Difference from V14 negotiated result: 4.0816 percentage points
+
+VALIDATION
+------------------------------------------
+Original integrity: PASSED
+Optimized integrity: PASSED
+Original routing status: INCOMPLETE
+Optimized routing status: INCOMPLETE
+Placement assessment: CONNECTIVITY_IMPROVED
+
+Same router settings: VERIFIED
+New routing performed: YES
+V14 reports overwritten: NO
+Further negotiated optimization: PENDING
+Manufacturing sign-off: NOT PERFORMED
+Timing values: SINGLE RUN
+Historical V14 result uses a different optimization algorithm.

@@ -1,0 +1,5 @@
+Policy,Strategy,Available_Nodes,Initial_Connected,Initially_Reachable_Failures,Reachability_Upper_Bound,Final_Connected,Final_Disconnected,Recovered_Sinks,Connectivity,Complete_Nets,Open_Nets,Wire_Length,Vias,Overcell_Wire_Nodes,Shorts,Integrity_Errors,Expanded_Nodes,Elapsed_ms
+"BASELINE","SHORTEST_FIRST","7809","137","0","137","137","108","0","55.91836734693877","48","82","3309","394","0","0","0","0","106.323625"
+"M4_OVERCELL","LONGEST_FIRST","8826","137","7","144","143","102","6","58.36734693877551","54","76","3725","448","71","0","0","19533","640.71025"
+"M3_M4_PLANAR_ONLY","SHORTEST_FIRST","9843","137","10","147","145","100","8","59.183673469387756","56","74","3708","438","103","0","0","24560","729.746375"
+"M3_M4_UPPER_VIAS","SHORTEST_FIRST","9843","137","10","147","147","98","10","60.0","57","73","3789","460","131","0","0","33087","918.645958"

@@ -1,0 +1,5 @@
+Policy,Available_Nodes,Added_Nodes,Graph_Edges,Via_Edges,Overcell_Via_Edges,Seed_Connected,Static_Reachable,Occupied_Reachable,Additional_Reachable,Shorts,Integrity_Errors,Elapsed_ms
+"BASELINE","7809","0","17966","5589","0","137","245","137","0","0","0","577.802792"
+"M4_OVERCELL","8826","1017","20696","5589","0","137","245","144","7","0","0","681.089042"
+"M3_M4_PLANAR_ONLY","9843","2034","23426","5589","0","137","245","147","10","0","0","795.969125"
+"M3_M4_UPPER_VIAS","9843","2034","24443","6606","1017","137","245","147","10","0","0","802.2105"

@@ -1,0 +1,9 @@
+Gate_Type,Instances,Total_Input_Capacitance_fF,Estimated_Leakage_uW
+$_ANDNOT_,11,28.6000,0.8800
+$_AND_,32,76.8000,2.4000
+$_NAND_,45,90.0000,2.4750
+$_NOR_,4,8.8000,0.2400
+$_ORNOT_,8,20.8000,0.6400
+$_OR_,13,31.2000,0.9750
+$_XNOR_,3,9.6000,0.3300
+$_XOR_,3,9.6000,0.3300

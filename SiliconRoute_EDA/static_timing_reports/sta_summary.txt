@@ -1,0 +1,71 @@
+==========================================
+SILICONROUTE V18 - STATIC TIMING REPORT
+==========================================
+
+ANALYSIS SCOPE
+
+Educational combinational timing analysis.
+Logic delays use illustrative cell models.
+Net delays use simplified RC estimates.
+Timing budget is an assumed input-output budget.
+
+Reference timing budget: 1000.0000 ps
+Real hardware designs: 5
+Logical timing endpoints: 17
+
+LOGICAL TIMING BENCHMARK
+------------------------------------------
+simple_and               Delay=   24.1248 ps | Slack=  975.8752 ps | Freq=   41.4511 GHz
+half_adder               Delay=   37.4960 ps | Slack=  962.5040 ps | Freq=   26.6695 GHz
+full_adder               Delay=   77.1168 ps | Slack=  922.8832 ps | Freq=   12.9673 GHz
+ripple_carry_adder       Delay=  205.4768 ps | Slack=  794.5232 ps | Freq=    4.8667 GHz
+alu_4bit                 Delay=  385.3244 ps | Slack=  614.6756 ps | Freq=    2.5952 GHz
+
+ALU LOGICAL TIMING RESULT
+------------------------------------------
+Physical gates: 119
+Electrical nets: 130
+Timing nodes: 375
+Total timing arcs: 483
+Output timing endpoints: 7
+Critical path delay: 385.3244 ps
+Critical path cell delay: 373.5100 ps
+Critical path wire delay: 11.8144 ps
+Critical path cell arcs: 10
+Critical path net arcs: 11
+Worst output slack: 614.6756 ps
+WNS: 0.0000 ps
+TNS: 0.0000 ps
+Estimated reciprocal-delay frequency: 2.5952 GHz
+Logical status: MODELED_BUDGET_MET
+
+ALU STRICT ROUTED TIMING RESULT
+------------------------------------------
+V17 routing connectivity: 79.5918%
+Physically connected sink paths: 195
+Missing physical sink paths: 50
+Strict available output endpoints: 0
+Strict unavailable output endpoints: 7
+Strict available maximum delay: UNAVAILABLE
+Strict unavailable timing nodes: 274
+Strict missing arc delays: 50
+Complete physical design frequency: UNAVAILABLE
+Physical timing status: INCOMPLETE_PHYSICAL_TIMING
+
+FINAL VALIDATION
+------------------------------------------
+Arrival recurrence: VERIFIED
+Required-time recurrence: VERIFIED
+Slack accounting: VERIFIED
+Critical path reconstruction: VERIFIED
+Incomplete physical dependencies: VERIFIED
+V17 routing modification: NOT PERFORMED
+Technology-specific sign-off: NOT PERFORMED
+Setup and hold analysis: NOT PERFORMED
+Clock tree timing: NOT PERFORMED
+Logical timing estimates are not measured timing.
+Incomplete routes prevent physical timing closure.
+
+Passed tests: 43
+Failed tests: 0
+Execution time: 3419.3301 ms

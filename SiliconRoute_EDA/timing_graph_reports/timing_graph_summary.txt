@@ -1,0 +1,60 @@
+==========================================
+SILICONROUTE V18 - TIMING GRAPH REPORT
+==========================================
+
+COMBINED HARDWARE STATISTICS
+
+Real hardware designs: 5
+Physical gates: 147
+Electrical nets: 174
+Timing nodes: 485
+Electrical net arcs: 311
+Cell timing arcs: 294
+Total timing arcs: 605
+Primary input bits: 27
+Primary output bits: 17
+
+ACTUAL ALU TIMING GRAPH
+
+Module: alu_4bit
+Physical gates: 119
+Electrical nets: 130
+
+Timing nodes: 375
+Cell input nodes: 238
+Cell output nodes: 119
+Primary input nodes: 11
+Primary output nodes: 7
+
+Electrical net arcs: 245
+Cell timing arcs: 238
+Total timing arcs: 483
+
+Topological ordering: VALID
+Combinational cycles: NONE DETECTED
+Maximum logic depth: 12
+
+V17 PHYSICAL ROUTE STATUS
+
+Physically connected net arcs: 195
+Physically disconnected net arcs: 50
+
+Historical routing connectivity: 79.5918%
+
+ROUTING AND TIMING STATUS
+
+Logical timing graph: COMPLETE
+Physical routing: INCOMPLETE
+Logical reachability is not physical connectivity.
+Open physical connections remain explicitly marked.
+
+Gate delay analysis: NOT PERFORMED
+Wire delay analysis: NOT PERFORMED
+Static timing analysis: NOT PERFORMED
+Critical path analysis: NOT PERFORMED
+Technology-specific sign-off: NOT PERFORMED
+
+Passed tests: 60
+Failed tests: 0
+
+Execution time: 3258.907 ms

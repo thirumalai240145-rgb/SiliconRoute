@@ -1,0 +1,58 @@
+==========================================
+SILICONROUTE V16 - ROUTING RESOURCE PLANNER
+==========================================
+
+Module: alu_4bit
+Actual connected sinks: 137
+Actual disconnected sinks: 108
+Actual connectivity: 55.9184%
+
+CURRENT ROUTING CAPACITY
+------------------------------------------
+Total grid nodes: 11520
+Blocked nodes: 3711
+Nonblocked routing nodes: 7809
+
+LAYER CAPACITY ANALYSIS
+------------------------------------------
+M1 | Total=2880 | Blocked=660 | Wire=1238 | Empty=804 | Utilization=55.77% | Potential=0
+M2 | Total=2880 | Blocked=1017 | Wire=967 | Empty=896 | Utilization=51.91% | Potential=0
+M3 | Total=2880 | Blocked=1017 | Wire=894 | Empty=969 | Utilization=47.99% | Potential=1017
+M4 | Total=2880 | Blocked=1017 | Wire=664 | Empty=1199 | Utilization=35.64% | Potential=1017
+
+UPPER-LAYER CAPACITY EXPERIMENT
+------------------------------------------
+Potential over-cell nodes: 2034
+Projected nonblocked capacity: 9843
+Projected capacity gain: 26.0469%
+Obstacle removal: NOT PERFORMED
+Technology legality: NOT ESTABLISHED
+
+RESOURCE RESERVATION COMPARISON
+------------------------------------------
+Metric                               Strict  Conditional
+Assigned connections                     14           74
+Available pairs                          14           14
+Conditional pairs                         0           60
+Unassigned connections                   94           34
+Selected pin paths                       27          131
+Reserved nodes                          108          524
+Blocking nets                             0           36
+
+LAYER RESERVATION DISTRIBUTION
+------------------------------------------
+M1 | Strict=102 | Conditional=449
+M2 | Strict=6 | Conditional=71
+M3 | Strict=0 | Conditional=4
+M4 | Strict=0 | Conditional=0
+
+FINAL RESOURCE PLANNING STATUS
+------------------------------------------
+Reservations are read-only proposals.
+Conditional paths require further recovery.
+Onward routing space is not reserved.
+Full connection recovery: NOT PERFORMED
+Upper-layer obstacle removal: NOT PERFORMED
+Previous V15 routing: PRESERVED
+Manufacturing sign-off: NOT PERFORMED
+Planning time: 75.1692 ms

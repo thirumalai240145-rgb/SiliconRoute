@@ -1,0 +1,59 @@
+==========================================
+SILICONROUTE V16 - ACCESS-AWARE ROUTER
+==========================================
+
+Module: alu_4bit
+Routing scenarios evaluated: 16
+Selected geometry policy: M3_M4_UPPER_VIAS
+Selected priority strategy: SHORTEST_FIRST
+
+BEST RESULT PER GEOMETRY POLICY
+------------------------------------------
+BASELINE                 | Sinks=137 | Gain=0 | 55.9184%
+M4_OVERCELL              | Sinks=143 | Gain=6 | 58.3673%
+M3_M4_PLANAR_ONLY        | Sinks=145 | Gain=8 | 59.1837%
+M3_M4_UPPER_VIAS         | Sinks=147 | Gain=10 | 60.0000%
+
+ACTUAL ROUTING IMPROVEMENT
+------------------------------------------
+Total sink endpoints: 245
+Initial connected sinks: 137
+Final connected sinks: 147
+Recovered sinks: 10
+Remaining failed sinks: 98
+Initial connectivity: 55.9184%
+Final connectivity: 60.0000%
+Connectivity gain: 4.0816 percentage points
+Initial complete nets: 48
+Final complete nets: 57
+Remaining open nets: 73
+Initial reachability upper bound: 147
+Initial wire length: 3309
+Final wire length: 3789
+Initial vias: 394
+Final vias: 460
+Used over-cell routing nodes: 131
+
+TRANSACTION STATISTICS
+------------------------------------------
+ADDED: 10
+ALREADY_CONNECTED: 0
+NO_PATH: 0
+SEARCH_LIMIT: 0
+REJECTED: 0
+Expanded search nodes: 33087
+Elapsed milliseconds: 918.6460
+
+FINAL VALIDATION
+------------------------------------------
+Short circuits: 0
+Integrity errors: 0
+Independent validation: PASSED
+Original sink identities preserved: YES
+Routing completion: INCOMPLETE
+Actual experimental routing: PERFORMED
+Original V15 routes modified: NO
+Foreign-wire rip-up: NOT PERFORMED
+Timing values: SINGLE RUN PER SCENARIO
+Technology legality: NOT ESTABLISHED
+Manufacturing sign-off: NOT PERFORMED

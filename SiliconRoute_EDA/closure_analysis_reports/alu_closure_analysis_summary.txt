@@ -1,0 +1,67 @@
+==========================================
+SILICONROUTE V17 - ROUTING CLOSURE ANALYSIS
+==========================================
+
+Module: alu_4bit
+Connected sinks: 182
+Remaining failed sinks: 63
+Open electrical nets: 44
+Actual connectivity: 74.2857%
+
+FAILURE CLASSIFICATION
+------------------------------------------
+STATIC_TOPOLOGY_DISCONNECTED: 0
+BOTH_ENDPOINTS_ISOLATED: 18
+SOURCE_TREE_ISOLATED: 28
+SINK_ISOLATED: 9
+GLOBAL_OCCUPANCY_CONFLICT: 8
+AVAILABLE_BUT_UNROUTED: 0
+
+DIAGNOSTIC SEARCH RESULTS
+------------------------------------------
+Diagnostic paths found: 189
+Unique blocking nets: 56
+Preferred-path foreign node hits: 238
+
+TOP BLOCKING NETS
+------------------------------------------
+1. a[1] | Failed sinks=12 | Affected nets=7 | Hits=14 | Existing connected sinks=7
+2. opcode[2] | Failed sinks=11 | Affected nets=8 | Hits=14 | Existing connected sinks=9
+3. b[2] | Failed sinks=11 | Affected nets=9 | Hits=11 | Existing connected sinks=4
+4. a[3] | Failed sinks=10 | Affected nets=9 | Hits=13 | Existing connected sinks=7
+5. $abc$493$new_n51 | Failed sinks=9 | Affected nets=6 | Hits=13 | Existing connected sinks=4
+6. opcode[1] | Failed sinks=9 | Affected nets=7 | Hits=10 | Existing connected sinks=4
+7. $abc$493$new_n35 | Failed sinks=8 | Affected nets=5 | Hits=9 | Existing connected sinks=5
+8. b[1] | Failed sinks=8 | Affected nets=5 | Hits=8 | Existing connected sinks=4
+9. a[0] | Failed sinks=7 | Affected nets=6 | Hits=14 | Existing connected sinks=7
+10. $abc$493$new_n34 | Failed sinks=7 | Affected nets=5 | Hits=8 | Existing connected sinks=2
+
+LAYER OCCUPANCY AND CONFLICTS
+------------------------------------------
+M1 | Capacity=2220 | Occupied=1349 | Utilization=60.77% | Conflict hits=132
+M2 | Capacity=1863 | Occupied=1017 | Utilization=54.59% | Conflict hits=39
+M3 | Capacity=2880 | Occupied=1431 | Utilization=49.69% | Conflict hits=53
+M4 | Capacity=2880 | Occupied=1264 | Utilization=43.89% | Conflict hits=14
+
+TOP FAILED NET RECOVERY PRIORITIES
+------------------------------------------
+1. $abc$493$new_n23 | Failed sinks=5 | Unique blockers=13 | Foreign hits=27
+2. $abc$493$new_n19 | Failed sinks=3 | Unique blockers=6 | Foreign hits=13
+3. $abc$493$new_n26 | Failed sinks=3 | Unique blockers=6 | Foreign hits=13
+4. $abc$493$new_n33 | Failed sinks=3 | Unique blockers=7 | Foreign hits=13
+5. $abc$493$new_n52 | Failed sinks=3 | Unique blockers=7 | Foreign hits=12
+6. $abc$493$new_n48 | Failed sinks=2 | Unique blockers=2 | Foreign hits=4
+7. $abc$493$new_n21 | Failed sinks=2 | Unique blockers=3 | Foreign hits=4
+8. $abc$493$new_n74 | Failed sinks=2 | Unique blockers=4 | Foreign hits=6
+9. b[3] | Failed sinks=2 | Unique blockers=4 | Foreign hits=6
+10. $abc$493$new_n39 | Failed sinks=2 | Unique blockers=5 | Foreign hits=9
+
+FINAL ANALYSIS STATUS
+------------------------------------------
+Diagnostic paths are hypothetical.
+Existing routes: PRESERVED
+Foreign wire removal: NOT PERFORMED
+New routing: NOT PERFORMED
+Global routing optimality: NOT ESTABLISHED
+Manufacturing sign-off: NOT PERFORMED
+Analysis time: 1417.2060 ms

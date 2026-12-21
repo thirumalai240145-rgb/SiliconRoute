@@ -1,0 +1,16 @@
+Module,Run,Elapsed_ms,Routing_Reproduced
+simple_and,1,9.906417,true
+simple_and,2,6.170917,true
+simple_and,3,2.570292,true
+half_adder,1,6.383125,true
+half_adder,2,3.918459,true
+half_adder,3,4.864917,true
+full_adder,1,31.778833,true
+full_adder,2,27.985792,true
+full_adder,3,33.2565,true
+ripple_carry_adder,1,561.4795,true
+ripple_carry_adder,2,529.126875,true
+ripple_carry_adder,3,519.070167,true
+alu_4bit,1,11058.672708,true
+alu_4bit,2,11088.362709,true
+alu_4bit,3,11117.510667,true

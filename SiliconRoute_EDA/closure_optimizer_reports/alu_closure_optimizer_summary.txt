@@ -1,0 +1,72 @@
+==========================================
+SILICONROUTE V17 - ROUTING CLOSURE OPTIMIZER
+==========================================
+
+Module: alu_4bit
+Geometry: M3_M4_UPPER_VIAS
+Electrical nets: 130
+Total sinks: 245
+Selected strategy: MULTI_NET_REFERENCE
+
+OPTIMIZATION STAGE COMPARISON
+------------------------------------------
+Strategy                                  Sinks     Nets    Percent
+MULTI_NET_REFERENCE                         195       96   79.5918%
+STEP3_NEGOTIATED_REFERENCE                  185       95   75.5102%
+STEP4_PROTECTED_REFERENCE                   194       96   79.1837%
+INITIAL_CROSSOVER_MOST_COMPLETE_FIRST       180       98   73.4694%
+RENEGOTIATED_CLOSURE                        195       96   79.5918%
+EXPANDED_PROTECTED_RECOVERY                 195       96   79.5918%
+EXPANDED_AGGREGATE_RECOVERY                 195       96   79.5918%
+FINAL_CROSSOVER_MOST_COMPLETE_FIRST         180       98   73.4694%
+FINAL_CROSSOVER_SHORT_NET_FIRST             165       90   67.3469%
+FINAL_CROSSOVER_HIGH_FANOUT_FIRST           155       64   63.2653%
+FINAL_ADD_ONLY_CLEANUP                      195       96   79.5918%
+
+CONNECTIVITY PROGRESSION
+------------------------------------------
+Step 5 initial connected sinks: 195
+Final connected sinks: 195
+Net recovered sinks: 0
+Remaining failed sinks: 50
+Initial connectivity: 79.5918%
+Final connectivity: 79.5918%
+Connectivity gain: 0.0000 percentage points
+Newly connected sink identities: 0
+Lost starting sink identities: 0
+
+PHYSICAL ROUTING QUALITY
+------------------------------------------
+Initial complete nets: 96
+Final complete nets: 96
+Remaining open nets: 34
+Initial wire length: 5017
+Final wire length: 5017
+Initial vias: 686
+Final vias: 686
+Over-cell wire nodes: 1185
+
+PERFORMANCE STATISTICS
+------------------------------------------
+Evaluated stages: 11
+Unique legal portfolio states: 6
+Best-state updates: 0
+Reported routing searches: 4885
+Reported expanded routing nodes: 8081369
+Reused branch records: 912
+Total elapsed time: 15.7568 seconds
+
+FINAL VALIDATION
+------------------------------------------
+Short circuits: 0
+Integrity errors: 0
+Independent validation: PASSED
+Routing completion: INCOMPLETE
+Final assessment: REFERENCE_PRESERVED_OR_QUALITY_IMPROVED
+Aggregate connectivity regression: NOT ACCEPTED
+Individual sink identities may change.
+Provisional route hints are not committed automatically.
+Original Step 3 and Step 4 routes: PRESERVED
+Technology legality: NOT ESTABLISHED
+Global optimum: NOT GUARANTEED
+Manufacturing sign-off: NOT PERFORMED

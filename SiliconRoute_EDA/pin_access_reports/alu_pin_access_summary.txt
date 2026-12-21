@@ -1,0 +1,77 @@
+==========================================
+SILICONROUTE V16 - PIN ACCESS ANALYSIS
+==========================================
+
+Module: alu_4bit
+Physical pins: 375
+Electrical nets: 130
+Metal layers: 4
+
+CONTROL AND OPTIMIZED COMPARISON
+------------------------------------------
+Metric                                 Control    Optimized
+Connected sinks                       113.0000     137.0000
+Failed sinks                          132.0000     108.0000
+Connectivity percent                   46.1224      55.9184
+Static isolated pins                    0.0000       0.0000
+Occupancy isolated pins                96.0000      71.0000
+Single-exit pins                      189.0000     212.0000
+Available direct exits                391.0000     420.0000
+
+FAILURE CLASSIFICATION
+------------------------------------------
+CONNECTED                             113.0000     137.0000
+DRIVER_STATIC_ISOLATED                  0.0000       0.0000
+SINK_STATIC_ISOLATED                    0.0000       0.0000
+STATIC_TOPOLOGY_DISCONNECTED            0.0000       0.0000
+DRIVER_OCCUPANCY_ISOLATED              80.0000      56.0000
+SINK_OCCUPANCY_ISOLATED                23.0000      22.0000
+GLOBAL_OCCUPANCY_CONFLICT              29.0000      30.0000
+ROUTE_AVAILABLE_BUT_UNCONNECTED         0.0000       0.0000
+
+TOP OPTIMIZED PIN ACCESS PRIORITIES
+------------------------------------------
+1. $abc$493$blif$493$44.B[0] | Net=$abc$493$new_n62 | Static exits=2 | Available exits=0 | Score=189
+2. $abc$493$blif$493$6.B[0] | Net=b[1] | Static exits=2 | Available exits=0 | Score=188
+3. $abc$493$blif$493$80.B[0] | Net=$abc$493$new_n93 | Static exits=2 | Available exits=0 | Score=188
+4. $abc$493$blif$493$89.B[0] | Net=$abc$493$new_n107 | Static exits=2 | Available exits=0 | Score=188
+5. $abc$493$blif$493$103.A[0] | Net=$abc$493$new_n28 | Static exits=2 | Available exits=0 | Score=187
+6. $abc$493$blif$493$104.A[0] | Net=$abc$493$new_n27 | Static exits=2 | Available exits=0 | Score=187
+7. $abc$493$blif$493$108.A[0] | Net=$abc$493$new_n26 | Static exits=2 | Available exits=0 | Score=187
+8. $abc$493$blif$493$70.B[0] | Net=$abc$493$new_n88 | Static exits=2 | Available exits=0 | Score=187
+9. $abc$493$blif$493$13.A[0] | Net=$abc$493$new_n23 | Static exits=1 | Available exits=0 | Score=175
+10. $abc$493$blif$493$14.A[0] | Net=$abc$493$new_n22 | Static exits=1 | Available exits=0 | Score=175
+11. $abc$493$blif$493$21.A[0] | Net=$abc$493$new_n39 | Static exits=1 | Available exits=0 | Score=175
+12. $abc$493$blif$493$28.B[0] | Net=$abc$493$new_n46 | Static exits=1 | Available exits=0 | Score=175
+13. $abc$493$blif$493$29.A[0] | Net=$abc$493$new_n42 | Static exits=1 | Available exits=0 | Score=175
+14. $abc$493$blif$493$35.B[0] | Net=$abc$493$new_n53 | Static exits=1 | Available exits=0 | Score=175
+15. $abc$493$blif$493$38.B[0] | Net=$abc$493$new_n56 | Static exits=1 | Available exits=0 | Score=175
+
+TOP LOCAL BLOCKING NETS
+------------------------------------------
+1. a[1] | Affected pins=18 | Failed sinks=9 | Exit hits=18
+2. a[0] | Affected pins=16 | Failed sinks=5 | Exit hits=17
+3. b[0] | Affected pins=6 | Failed sinks=4 | Exit hits=6
+4. a[3] | Affected pins=11 | Failed sinks=3 | Exit hits=11
+5. a[2] | Affected pins=11 | Failed sinks=2 | Exit hits=11
+6. $abc$493$new_n51 | Affected pins=7 | Failed sinks=2 | Exit hits=8
+7. opcode[2] | Affected pins=6 | Failed sinks=2 | Exit hits=6
+8. $abc$493$new_n136 | Affected pins=3 | Failed sinks=2 | Exit hits=4
+9. $abc$493$new_n92 | Affected pins=4 | Failed sinks=2 | Exit hits=4
+10. result[3] | Affected pins=3 | Failed sinks=2 | Exit hits=4
+
+OPTIMIZED LAYER RESOURCE CAPACITY
+------------------------------------------
+M1 | Blocked=660 | Wire nodes=1238 | Empty nodes=804 | Wire utilization=55.77%
+M2 | Blocked=1017 | Wire nodes=967 | Empty nodes=896 | Wire utilization=51.91%
+M3 | Blocked=1017 | Wire nodes=894 | Empty nodes=969 | Wire utilization=47.99%
+M4 | Blocked=1017 | Wire nodes=664 | Empty nodes=1199 | Wire utilization=35.64%
+
+FINAL DIAGNOSTIC STATUS
+Actual V15 connectivity: 55.9184%
+Routing modification: NOT PERFORMED
+Pin relocation: NOT PERFORMED
+Diagnostic reachability is not a committed physical route.
+Local blocking nets are immediate pin-neighborhood blockers.
+Layout units: ABSTRACT
+Manufacturing sign-off: NOT PERFORMED

@@ -1,0 +1,36 @@
+
+==========================================
+
+SILICONROUTE V14 - ADAPTIVE ROUTING REPORT
+
+==========================================
+
+Module: alu_4bit
+Metal layers: 4
+Total electrical nets: 130
+Total sinks: 245
+Initial connected sinks: 99
+Final connected sinks: 99
+Recovered sinks: 0
+Initial connectivity: 40.4082%
+Final connectivity: 40.4082%
+Connectivity gain: 0.0000 percentage points
+Initial fully routed nets: 36
+Final fully routed nets: 36
+Remaining open nets: 94
+Remaining disconnected sinks: 146
+Initial wire length: 2549
+Final wire length: 2549
+Initial vias: 202
+Final vias: 202
+Optimization rounds: 8
+Total transactions: 144
+Accepted transactions: 20
+Temporary regressions accepted: 6
+Short circuits: 0
+Integrity errors: 0
+Independent validation: PASSED
+Best-state restoration: VERIFIED
+Routing completion: INCOMPLETE
+Execution time: 19146.3043 ms
+Manufacturing sign-off: NOT PERFORMED

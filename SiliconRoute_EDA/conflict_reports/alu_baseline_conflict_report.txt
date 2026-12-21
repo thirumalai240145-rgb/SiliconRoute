@@ -1,0 +1,49 @@
+SILICONROUTE V14 - ROUTING CONFLICT REPORT
+==========================================
+Module: alu_4bit
+Metal layers: 2
+Total nets: 130
+Fully routed nets: 25
+Connected sinks: 80
+Failed sinks: 165
+Sink connectivity: 32.65%
+Analyzed failed sinks: 165
+Unique blocking nets: 33
+Affected electrical nets: 105
+Total blocked node hits: 883
+Average blocking nets per conflict: 3.82
+
+CONFLICT DISTRIBUTION
+OCCUPANCY_CONFLICT: 165
+STATIC_TOPOLOGY_DISCONNECTED: 0
+NO_OCCUPANCY_CONFLICT: 0
+SEARCH_LIMIT_REACHED: 0
+
+SEVERITY DISTRIBUTION
+NONE: 0
+LOW: 18
+MEDIUM: 23
+HIGH: 63
+CRITICAL: 61
+
+TOP BLOCKING NETS
+1. a[1] | Affected sinks: 107 | Affected nets: 71 | Score: 2418
+2. a[2] | Affected sinks: 86 | Affected nets: 60 | Score: 1941
+3. $abc$493$new_n35 | Affected sinks: 73 | Affected nets: 57 | Score: 1864
+4. b[2] | Affected sinks: 58 | Affected nets: 43 | Score: 1401
+5. a[3] | Affected sinks: 61 | Affected nets: 45 | Score: 1367
+6. opcode[2] | Affected sinks: 49 | Affected nets: 38 | Score: 1240
+7. opcode[0] | Affected sinks: 42 | Affected nets: 39 | Score: 1042
+8. b[1] | Affected sinks: 26 | Affected nets: 16 | Score: 521
+9. a[0] | Affected sinks: 23 | Affected nets: 17 | Score: 499
+10. zero | Affected sinks: 19 | Affected nets: 18 | Score: 464
+
+Analysis complete: true
+Analysis time: 482.693 ms
+
+Diagnostic paths are hypothetical.
+Foreign wires were not actually removed.
+Blocking nets are path-specific candidates.
+Conflict scores are heuristic priorities.
+Routing modification: NOT PERFORMED
+Manufacturing sign-off: NOT PERFORMED

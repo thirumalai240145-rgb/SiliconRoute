@@ -1,0 +1,42 @@
+==========================================
+SILICONROUTE V18 - TIMING LIBRARY REPORT
+==========================================
+
+Technology model: EDUCATIONAL ASSUMPTIONS
+Supply voltage: 1.00 V
+Reference frequency: 1.00 GHz
+Reference period: 1000.00 ps
+
+Supported gate types: 8
+Real hardware designs: 5
+Combined physical cells: 147
+Combined electrical nets: 174
+Combined physical pins: 485
+Combined physical cell area: 1290
+
+Timing mapped cells: 147
+Timing mapping coverage: 100.00%
+
+ALU physical cells: 119
+ALU timing mapped cells: 119
+ALU total modeled gate input capacitance: 275.4000 fF
+ALU modeled leakage power: 8.2700 uW
+
+Historical V17 connected sinks: 195 / 245
+Historical V17 connectivity: 79.5918%
+
+Static timing analysis: NOT PERFORMED
+Critical path analysis: NOT PERFORMED
+Actual switching activity: NOT MEASURED
+Whole-design dynamic power: NOT ESTIMATED
+Routing modification: NOT PERFORMED
+
+Timing coefficients are illustrative.
+No characterized Liberty library used.
+No physical RC extraction performed.
+Technology-specific sign-off: NOT PERFORMED
+
+Passed tests: 30
+Failed tests: 0
+
+Execution time: 1472.273 ms

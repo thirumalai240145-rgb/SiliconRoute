@@ -1,0 +1,4 @@
+Iteration,Label,Connected_Sinks,Failed_Sinks,Connectivity_Percent,Occupancy_Conflicts,Critical_Conflicts,Active_Hotspots,Active_Blocking_Nets,Recurring_Hotspots,Recurring_Nets,Blocked_Node_Hits,Total_Node_Penalty,Total_Net_Penalty
+1,"MEASURED_FOUR_LAYERS",98,147,40.0000,147,1,246,39,0,0,328,656.0000,782.2500
+2,"REPLAY_02_SAME_SNAPSHOT",98,147,40.0000,147,1,246,39,246,39,328,1951.6000,1564.1625
+3,"REPLAY_03_SAME_SNAPSHOT",98,147,40.0000,147,1,246,39,246,39,328,3163.5600,2246.3381

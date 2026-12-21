@@ -199,3 +199,22 @@ through Java software development.
 
 ![Routing Optimization](SiliconRoute_EDA/optimization_visuals/alu_optimization_dashboard.png)
 
+## V19.1 — Dashboard Integration Update
+
+- Unified navigation for V13 to V19 development stages.
+- V13 historical routing benchmark dashboard.
+- V14 congestion dashboard shortcut.
+- V16 resource optimization dashboard.
+- High-resolution historical PNG exports (2400 x 1800).
+- Existing routing and modeled PPA results preserved.
+
+### V13 — Initial Routing
+
+![V13 Dashboard](SiliconRoute_EDA/studio_visuals/siliconroute_v13_historical_dashboard.png)
+
+### V16 — Resource Optimization
+
+![V16 Dashboard](SiliconRoute_EDA/studio_visuals/siliconroute_v16_historical_dashboard.png)
+
+V13 and V16 display recorded historical benchmark results.
+They do not execute new routing or reconstruct physical layouts.

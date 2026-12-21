@@ -1956,6 +1956,224 @@ public final class SiliconRouteStudio {
         }
     }
 
+
+    // ==========================================
+    // V13 AND V16 HISTORICAL BENCHMARK DASHBOARDS
+    // ==========================================
+    // These snapshots reproduce recorded ALU benchmark metrics.
+    // They do not reconstruct physical geometry or execute routing.
+    private static final int HISTORICAL_TOTAL_SINKS = 245;
+
+    private static void historicalBar(
+            Graphics2D g, String name, int connected,
+            int y, Color color
+    ) {
+        double percent = 100.0 * connected / HISTORICAL_TOTAL_SINKS;
+        text(g, name, 40, y, 18, WHITE, true);
+        text(g, connected + " / " + HISTORICAL_TOTAL_SINKS
+                + "   |   " + format4(percent) + "%",
+                850, y, 17, color, true);
+        g.setColor(BACKGROUND);
+        g.fillRoundRect(40, y + 16, 1120, 24, 12, 12);
+        g.setColor(color);
+        g.fillRoundRect(40, y + 16,
+                (int) Math.round(1120 * percent / 100.0),
+                24, 12, 12);
+    }
+
+    private static void historicalDetail(
+            Graphics2D g, int x, int y,
+            String name, String value, Color color
+    ) {
+        text(g, name, x, y, 15, MUTED, false);
+        text(g, value, x, y + 29, 21, color, true);
+    }
+
+    private static void renderHistoricalDashboard(
+            Graphics2D g, int version
+    ) {
+        boolean v13 = version == 13;
+        if (!v13 && version != 16) {
+            throw new IllegalArgumentException("Unknown historical version: " + version);
+        }
+
+        g.setRenderingHint(RenderingHints.KEY_ANTIALIASING,
+                RenderingHints.VALUE_ANTIALIAS_ON);
+        g.setRenderingHint(RenderingHints.KEY_TEXT_ANTIALIASING,
+                RenderingHints.VALUE_TEXT_ANTIALIAS_ON);
+        g.setColor(BACKGROUND);
+        g.fillRect(0, 0, CANVAS_WIDTH, CANVAS_HEIGHT);
+
+        text(g, "SiliconRoute V" + version, 20, 38, 29, WHITE, true);
+        text(g, v13 ? "Initial multilayer routing benchmark"
+                : "Access-aware routing and resource optimization",
+                20, 63, 15, MUTED, false);
+        text(g, "alu_4bit | Historical ALU snapshot",
+                785, 37, 15, BLUE, true);
+        text(g, "Recorded results, not a live rerun",
+                785, 61, 13, MUTED, false);
+
+        int connected = v13 ? 80 : 182;
+        metric(g, 20, v13 ? "Two-layer baseline connectivity"
+                : "Final resource-optimized connectivity",
+                format4(100.0 * connected / HISTORICAL_TOTAL_SINKS) + "%",
+                GREEN);
+        metric(g, 310, "Connected sinks",
+                connected + " / " + HISTORICAL_TOTAL_SINKS, BLUE);
+        metric(g, 600, "Disconnected sinks",
+                String.valueOf(HISTORICAL_TOTAL_SINKS - connected), YELLOW);
+        metric(g, 890, v13 ? "Baseline metal layers" : "Fully routed nets",
+                v13 ? "2" : "86 / 130", PURPLE);
+
+        card(g, 20, 180, 1160, 355);
+        text(g, v13 ? "Two-layer and four-layer baseline comparison"
+                : "Connectivity recovery progression",
+                40, 215, 21, WHITE, true);
+
+        if (v13) {
+            historicalBar(g, "Original V13 - two metal layers", 80, 268, BLUE);
+            historicalBar(g, "V13 - four metal layers", 98, 352, GREEN);
+            text(g, "18 more connected sinks | +7.3469 percentage points",
+                    40, 461, 19, GREEN, true);
+            text(g, "The headline metrics describe the original two-layer baseline.",
+                    40, 497, 15, MUTED, false);
+        } else {
+            historicalBar(g, "V15 joint optimization reference", 137, 256, PURPLE);
+            historicalBar(g, "V16 access-aware routing", 147, 328, BLUE);
+            historicalBar(g, "V16 protected recovery", 181, 400, GREEN);
+            historicalBar(g, "V16 final resource optimization", 182, 472, GREEN);
+        }
+
+        card(g, 20, 550, 565, 285);
+        card(g, 600, 550, 580, 285);
+        text(g, "Hardware and routing metrics", 40, 584, 20, WHITE, true);
+        text(g, v13 ? "Benchmark comparison" : "Recovery and validation",
+                620, 584, 20, WHITE, true);
+
+        if (v13) {
+            historicalDetail(g, 40, 620, "Physical gates", "119", BLUE);
+            historicalDetail(g, 310, 620, "Electrical nets", "130", PURPLE);
+            historicalDetail(g, 40, 706, "Required sink endpoints", "245", WHITE);
+            historicalDetail(g, 310, 706, "Four-layer connectivity", "40.0000%", GREEN);
+            historicalDetail(g, 620, 620, "Two-layer disconnected sinks", "165", YELLOW);
+            historicalDetail(g, 900, 620, "Four-layer disconnected sinks", "147", YELLOW);
+            text(g, "Static historical benchmark; no route geometry displayed.",
+                    620, 766, 14, MUTED, false);
+            text(g, "Source: V15 reference comparison and V13 development report.",
+                    40, 807, 13, MUTED, false);
+        } else {
+            historicalDetail(g, 40, 620, "Complete nets", "86 / 130", GREEN);
+            historicalDetail(g, 310, 620, "Open nets", "44", YELLOW);
+            historicalDetail(g, 40, 706, "Wire length (abstract)", "4333", BLUE);
+            historicalDetail(g, 310, 706, "Vias", "638", PURPLE);
+            historicalDetail(g, 620, 620, "Accepted transactions", "25 / 240", GREEN);
+            historicalDetail(g, 900, 620, "Optimization rounds", "10", BLUE);
+            historicalDetail(g, 620, 706, "Reported shorts / integrity errors", "0 / 0", GREEN);
+            historicalDetail(g, 900, 706, "Recovered vs V16 access", "+35 sinks", GREEN);
+            text(g, "Source: V16 resource optimizer summary and convergence report.",
+                    40, 807, 13, MUTED, false);
+        }
+
+        text(g, "Historical summary only | Routing incomplete | Abstract routing graph | Manufacturing sign-off not performed",
+                20, 875, 14, YELLOW, false);
+    }
+
+    private static BufferedImage historicalDashboardImage(int version) {
+        BufferedImage image = new BufferedImage(
+                EXPORT_WIDTH, EXPORT_HEIGHT, BufferedImage.TYPE_INT_RGB);
+        Graphics2D g = image.createGraphics();
+        try {
+            g.scale(EXPORT_WIDTH / (double) CANVAS_WIDTH,
+                    EXPORT_HEIGHT / (double) CANVAS_HEIGHT);
+            renderHistoricalDashboard(g, version);
+        } finally {
+            g.dispose();
+        }
+        return image;
+    }
+
+    private static JPanel historicalDashboardPanel(
+            Catalog catalog, int version, Runnable openReport
+    ) {
+        JPanel panel = new JPanel(new BorderLayout());
+        panel.setBackground(BACKGROUND);
+
+        JPanel controls = new JPanel(new FlowLayout(FlowLayout.LEFT));
+        controls.setBackground(PANEL);
+
+        JButton report = new JButton("View source report");
+        report.addActionListener(event -> openReport.run());
+        controls.add(report);
+
+        JButton export = new JButton("Export PNG");
+        controls.add(export);
+        controls.add(label("2400 x 1800 | Historical ALU results", MUTED));
+
+        export.addActionListener(event -> {
+            try {
+                Path destination = catalog.root().resolve(
+                        "studio_visuals/siliconroute_v" + version
+                        + "_historical_dashboard.png");
+                if (Files.exists(destination)
+                        && JOptionPane.showConfirmDialog(panel,
+                        "Replace the previously generated historical PNG?\n"
+                                + destination,
+                        "Confirm PNG export", JOptionPane.YES_NO_OPTION)
+                                != JOptionPane.YES_OPTION) {
+                    return;
+                }
+                Files.createDirectories(destination.toAbsolutePath().getParent());
+                if (!ImageIO.write(historicalDashboardImage(version),
+                        "png", destination.toFile())) {
+                    throw new IllegalStateException("PNG export failed");
+                }
+                JOptionPane.showMessageDialog(panel,
+                        "Historical dashboard exported (2400 x 1800).\n"
+                                + destination);
+            } catch (Exception exception) {
+                JOptionPane.showMessageDialog(panel, exception.getMessage(),
+                        "Export failed", JOptionPane.ERROR_MESSAGE);
+            }
+        });
+
+        JPanel canvas = new JPanel() {
+            private static final long serialVersionUID = 1L;
+            @Override
+            protected void paintComponent(Graphics graphics) {
+                super.paintComponent(graphics);
+                Graphics2D g = (Graphics2D) graphics.create();
+                try {
+                    double scale = Math.min(getWidth() / (double) CANVAS_WIDTH,
+                            getHeight() / (double) CANVAS_HEIGHT);
+                    g.translate((getWidth() - CANVAS_WIDTH * scale) / 2.0,
+                            (getHeight() - CANVAS_HEIGHT * scale) / 2.0);
+                    g.scale(scale, scale);
+                    renderHistoricalDashboard(g, version);
+                } finally {
+                    g.dispose();
+                }
+            }
+        };
+        canvas.setBackground(BACKGROUND);
+        canvas.setPreferredSize(new Dimension(CANVAS_WIDTH, CANVAS_HEIGHT));
+        panel.add(controls, BorderLayout.NORTH);
+        panel.add(canvas, BorderLayout.CENTER);
+        return panel;
+    }
+
+    private static void selectHistoricalArtifact(
+            JFrame frame, JTabbedPane tabs, ReportExplorer explorer,
+            String path, String description
+    ) {
+        tabs.setSelectedComponent(explorer);
+        if (!explorer.selectArtifact(path)) {
+            JOptionPane.showMessageDialog(frame,
+                    description + " was not found in the loaded catalog.\n"
+                            + path,
+                    "Project artifact unavailable", JOptionPane.WARNING_MESSAGE);
+        }
+    }
+
     // ==========================================
     // MAIN UNIFIED EDA STUDIO WINDOW
     // ==========================================
@@ -2000,6 +2218,12 @@ public final class SiliconRouteStudio {
                         "Project Folder"
                 );
 
+        JButton v13Button = new JButton("V13 Baseline Dashboard");
+
+        JButton v14Button = new JButton("V14 Congestion Dashboard");
+
+        JButton v16Button = new JButton("V16 Resource Dashboard");
+
         JButton v15Button =
                 new JButton(
                         "V15 Placement Dashboard"
@@ -2022,7 +2246,7 @@ public final class SiliconRouteStudio {
                 YELLOW
         );
 
-        // Two-row toolbar ensures buttons remain visible.
+        // Separate dashboard rows keep historical shortcut buttons visible.
 
         JPanel rowOne = new JPanel(
                 new FlowLayout(
@@ -2046,34 +2270,30 @@ public final class SiliconRouteStudio {
 
         rowOne.add(folderButton);
 
-        JPanel rowTwo = new JPanel(
-                new FlowLayout(
-                        FlowLayout.LEFT,
-                        10,
-                        6
-                )
-        );
-
+        JPanel rowTwo = new JPanel(new GridLayout(1, 3, 8, 0));
         rowTwo.setBackground(PANEL);
-
+        rowTwo.setBorder(BorderFactory.createEmptyBorder(3, 10, 3, 10));
+        rowTwo.add(v13Button);
+        rowTwo.add(v14Button);
         rowTwo.add(v15Button);
 
-        rowTwo.add(v17Button);
+        JPanel rowThree = new JPanel(new GridLayout(1, 3, 8, 0));
+        rowThree.setBackground(PANEL);
+        rowThree.setBorder(BorderFactory.createEmptyBorder(3, 10, 3, 10));
+        rowThree.add(v16Button);
+        rowThree.add(v17Button);
+        rowThree.add(v18Button);
 
-        rowTwo.add(v18Button);
+        JPanel buttonRows = new JPanel(new GridLayout(3, 1));
+        buttonRows.add(rowOne);
+        buttonRows.add(rowTwo);
+        buttonRows.add(rowThree);
 
-        rowTwo.add(status);
-
-        JPanel toolbar = new JPanel(
-                new GridLayout(
-                        2,
-                        1
-                )
-        );
-
-        toolbar.add(rowOne);
-
-        toolbar.add(rowTwo);
+        JPanel toolbar = new JPanel(new BorderLayout());
+        toolbar.setBackground(PANEL);
+        toolbar.add(buttonRows, BorderLayout.CENTER);
+        status.setBorder(BorderFactory.createEmptyBorder(3, 10, 5, 10));
+        toolbar.add(status, BorderLayout.SOUTH);
 
         // Main view and report explorer.
 
@@ -2130,6 +2350,26 @@ public final class SiliconRouteStudio {
                 "Project Summary",
                 new JScrollPane(summary)
         );
+
+        // Append historical tabs so the original four tab indices stay unchanged.
+        JPanel v13Dashboard = historicalDashboardPanel(catalog, 13,
+                () -> selectHistoricalArtifact(frame, tabs, explorer,
+                        "benchmark_reports/SiliconRoute_V13_development_report.txt",
+                        "V13 development report"));
+        JPanel v16Dashboard = historicalDashboardPanel(catalog, 16,
+                () -> selectHistoricalArtifact(frame, tabs, explorer,
+                        "resource_optimization_reports/alu_resource_convergence.csv",
+                        "V16 resource convergence report"));
+
+        tabs.addTab("V13 Baseline", v13Dashboard);
+        tabs.addTab("V16 Resources", v16Dashboard);
+
+        v13Button.addActionListener(event -> tabs.setSelectedComponent(v13Dashboard));
+        v14Button.addActionListener(event ->
+                selectHistoricalArtifact(frame, tabs, explorer,
+                        "optimization_visuals/alu_optimization_dashboard.png",
+                        "V14 dashboard PNG"));
+        v16Button.addActionListener(event -> tabs.setSelectedComponent(v16Dashboard));
 
         // ======================================
         // DESIGN SELECTION
@@ -2228,12 +2468,9 @@ public final class SiliconRouteStudio {
 
                     tabs.setSelectedIndex(2);
 
-                    explorer.selectArtifact(
-
-                            "timing_power_visuals/"
-
-                            + "alu_timing_power_dashboard.png"
-                    );
+                    selectHistoricalArtifact(frame, tabs, explorer,
+                            "timing_power_visuals/alu_timing_power_dashboard.png",
+                            "V18 dashboard PNG");
                 }
         );
 
